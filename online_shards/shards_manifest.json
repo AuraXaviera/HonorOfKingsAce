@@ -1,13 +1,14 @@
 {
-  "manifestVersion": "5.0",
-  "appVersion": "3.0",
-  "buildCode": 26,
-  "updatedAt": "2026-11-26T05:46:04Z",
+  "manifestVersion": "6.0",
+  "appVersion": "3.1.2",
+  "buildCode": 29,
+  "updatedAt": "2026-12-10T06:12:09Z",
   "gameApk": {
     "testedVersionCodes": [
-      774472
+      774472,
+      856397
     ],
-    "versionName": "1.1.1"
+    "versionName": "2.0.1"
   },
   "packages": {
     "id": {
@@ -468,12 +469,98 @@
     }
   },
   "launcher": {
-    "versionCode": 26,
-    "versionName": "3.0",
+    "versionCode": 29,
+    "versionName": "3.1.2",
     "url": "",
     "message": {
-      "id": "Zenith Launcher 3.0 WAJIB untuk data terjemahan terbaru (game 1.12 ke atas); versi lama tidak mendapat update terjemahan lagi. Baru: Nanzareth dengan 5 metode koneksi + panduan langkah demi langkah. Unduh dari Discord Zenith, pasang menimpa versi lama.",
-      "en": "Zenith Launcher 3.0 is REQUIRED for the latest translation data (game 1.12 and newer); older versions no longer receive translation updates. New: Nanzareth with 5 connection methods + step-by-step guides. Download from the Zenith Discord and install over the old version."
+      "id": "Zenith Launcher 3.1.2 WAJIB untuk data terjemahan terbaru; versi lama tidak mendapat update terjemahan lagi. Unduh dari Discord Zenith, pasang menimpa versi lama.",
+      "en": "Zenith Launcher 3.1.2 is REQUIRED for the latest translation data; older versions no longer receive translation updates. Download from the Zenith Discord and install over the old version."
+    }
+  },
+  "packagesV6": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards_id_v3.1.zbe",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "50374823F3C39B550A9F846CD7568D1870E17D8868271EF39B3321BEF62C8639",
+          "installed": "3DAA37A22DC3325829D1EC4D3A8F66B22831749769AE3181B411D3E4ABE38DC1",
+          "packageHash": "1444349546872031199",
+          "alsoCompatible": [
+            "C03E1887E7C5BBF6799732EF4072B0AD5CF194A484D702C16AEF9A8ACA1503AD"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261209113025",
+        "version": "2.0.1.2",
+        "sizes": {
+          "1": 59389
+        }
+      },
+      "dataVersion": "2.0.1.2",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_id_v3.1.zbe",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_id_v3.1.zbe",
+      "sha256": "73EA2F3D97007CAADAB1444F909EDDED60102BFC4385E0C56715FA8C6D55A1E7",
+      "sizeBytes": 67872086,
+      "shardsIncluded": [
+        "1"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false,
+      "encryption": "zbe-v2",
+      "keyId": "50381ee3a42223b6401704416f8c3466",
+      "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
+      "plainSha256": "6A06925035D1FB052B4D4250F16E2E7AEEC031D6DE5E33B7AFB2D15310C4B723"
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en_v3.1.zbe",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "50374823F3C39B550A9F846CD7568D1870E17D8868271EF39B3321BEF62C8639",
+          "installed": "C03E1887E7C5BBF6799732EF4072B0AD5CF194A484D702C16AEF9A8ACA1503AD",
+          "packageHash": "1444349546872031199",
+          "alsoCompatible": [
+            "3DAA37A22DC3325829D1EC4D3A8F66B22831749769AE3181B411D3E4ABE38DC1"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261209113025",
+        "version": "2.0.1.2",
+        "sizes": {
+          "1": 59389
+        }
+      },
+      "dataVersion": "2.0.1.2",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_en_v3.1.zbe",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_en_v3.1.zbe",
+      "sha256": "F2AB4E138E33B8490C7E6D332CACF85B443247045FE65F859FCF18D5A7976FD3",
+      "sizeBytes": 68250366,
+      "shardsIncluded": [
+        "1"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false,
+      "encryption": "zbe-v2",
+      "keyId": "ad1a7da0402d3205e6714998b591845a",
+      "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
+      "plainSha256": "496B45CBFB051574292E4D82031A03CBAFD87E95E453301CD7E7F4A592D31F14"
     }
   }
 }
