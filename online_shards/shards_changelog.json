@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "2026-12-11.2",
+  "version": "2026-12-11.3",
   "date": "2026-12-11",
   "title": {
-    "id": "Zenith 3.1 (11 Des #2): Perbaikan 1.012 teks S2 + atlas judul Secret Technique (2.0.1.3)",
-    "en": "Zenith 3.1 (Dec 11 #2): 1,012 S2 card/text fixes + Secret Technique title atlas (2.0.1.3)"
+    "id": "Zenith 3.1 (11 Des #3): Cocok hotfix Season 2 — data 2.0.2.4 (20261211133450)",
+    "en": "Zenith 3.1 (Dec 11 #3): Matches Season 2 hotfix — data 2.0.2.4 (20261211133450)"
   },
   "notes": {
     "id": [
-      "Perbaikan 44 kartu ber-token Energi/EXP yang sempat setengah Mandarin (termasuk Farming Order, Triumph, Ziya, Shouyue, Snowman, dll.) + 968 teks gameplay Season 2 lainnya.",
-      "Pembaruan koordinat atlas tekstur Season 2: semua 32 judul kartu Secret Technique kini tampil bersih (Symphony of Tides, Taotie Apocalypse, dll.), plus atlas UI Lineup & badge Keyword Tutorial.",
-      "Label tombol 'Refresh gratis' dirapikan menjadi 'Free Roll' agar tidak terpotong di tombol toko.",
-      "Cocok penuh dengan hotfix data game 2.0.1.3 (build 20261210163213) untuk Launcher 3.1.2."
+      "Penyesuaian hotfix data game terbaru 2.0.2.4 (build 20261211133450) untuk APK Honor of Kings Ace 2.0.1 (kode 856397).",
+      "Mencakup seluruh 1.013 perbaikan teks kartu & gameplay Season 2 (termasuk Farming Order, Triumph, kartu ber-token Energi, tombol Free Roll) + teks baru 2.0.2.4.",
+      "Mencakup pembaruan koordinat atlas tekstur Season 2: semua 32 judul Secret Technique (Symphony of Tides, Taotie Apocalypse, dll.), atlas UI Lineup, & badge Keyword Tutorial.",
+      "Tidak perlu download ulang APK Zenith Launcher — cukup buka game sampai masuk lobi, lalu di Zenith tekan Cek Update dan Suntik Data."
     ],
     "en": [
-      "Fixed 44 Energy/EXP token-expanded card descriptions that showed mixed Chinese (including Farming Order, Triumph, Ziya, Shouyue, Snowman, etc.) + 968 additional Season 2 gameplay strings.",
-      "Updated Season 2 repacked texture atlas coordinates: all 32 Secret Technique card titles (Symphony of Tides, Taotie Apocalypse, etc.) plus Lineup & Tutorial Keyword UI atlases.",
-      "Shortened free refresh shop button label to 'Free Roll' to prevent clipping.",
-      "Fully compatible with game data hotfix 2.0.1.3 (build 20261210163213) for Launcher 3.1.2."
+      "Adapted for the latest game data hotfix 2.0.2.4 (build 20261211133450) on Honor of Kings Ace APK 2.0.1 (code 856397).",
+      "Includes all 1,013 Season 2 card & gameplay text fixes (Farming Order, Triumph, Energy-token cards, Free Roll button) + new 2.0.2.4 string.",
+      "Includes updated Season 2 texture atlas coordinates: all 32 Secret Technique titles (Symphony of Tides, Taotie Apocalypse, etc.), Lineup UI atlas, & Tutorial Keyword badges.",
+      "No Zenith Launcher APK reinstall needed — open the game to lobby, then tap Check Update and Inject Data in Zenith."
     ]
   }
 }
