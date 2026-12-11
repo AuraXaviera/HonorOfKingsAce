@@ -91,7 +91,7 @@ Every translation update published under [GitHub Releases](https://github.com/Au
 | :--- | :--- |
 | `online_shards/shards_manifest.json` | Primary Android release manifest (`v6.0`, `packagesV6` `.zbe` for Launcher `3.1+`; `packagesV5` legacy frozen at `v3.0`) |
 | `online_shards/shards_changelog.json` | Machine-readable changelog displayed inside Zenith Launcher |
-| `pc_catalog/catalog_en.json.gz` | Online translation catalog manifest for Zenith Patcher PC (`v3.1+`) |
+| `online_shards/pc_catalog_manifest.json` | Online translation catalog manifest for Zenith Patcher PC (`v3.1+`) |
 | `assets/` | Official repository branding assets (banner, emblem, social preview) |
 | [GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases) | Hosted `.zbe` translation packages for Android (`v3.1`) and Windows PC (`pc-data-*`) |
 
