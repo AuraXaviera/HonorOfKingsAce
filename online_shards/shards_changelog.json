@@ -1,23 +1,21 @@
 {
   "schema": 1,
-  "version": "2026-12-11.3",
+  "version": "2026-12-11.4",
   "date": "2026-12-11",
   "title": {
-    "id": "Zenith 3.1 (11 Des #3): Cocok hotfix Season 2 — data 2.0.2.4 (20261211133450)",
-    "en": "Zenith 3.1 (Dec 11 #3): Matches Season 2 hotfix — data 2.0.2.4 (20261211133450)"
+    "id": "Zenith 3.2 (11 Des #4): Data 2.0.2.4 + Indeks Mode Adaptif Hotfix",
+    "en": "Zenith 3.2 (Dec 11 #4): Data 2.0.2.4 + Adaptive Hotfix Mode Index"
   },
   "notes": {
     "id": [
-      "Penyesuaian hotfix data game terbaru 2.0.2.4 (build 20261211133450) untuk APK Honor of Kings Ace 2.0.1 (kode 856397).",
-      "Mencakup seluruh 1.013 perbaikan teks kartu & gameplay Season 2 (termasuk Farming Order, Triumph, kartu ber-token Energi, tombol Free Roll) + teks baru 2.0.2.4.",
-      "Mencakup pembaruan koordinat atlas tekstur Season 2: semua 32 judul Secret Technique (Symphony of Tides, Taotie Apocalypse, dll.), atlas UI Lineup, & badge Keyword Tutorial.",
-      "Tidak perlu download ulang APK Zenith Launcher — cukup buka game sampai masuk lobi, lalu di Zenith tekan Cek Update dan Suntik Data."
+      "Menambahkan indeks sidik tabel dasar (base_table_shas.json) di dalam paket bahasa 2.0.2.4 agar Mode Adaptif Hotfix di Zenith Launcher v3.2.0 aktif otomatis saat Tencent merilis hotfix kecil berikutnya.",
+      "Mencakup seluruh terjemahan Season 2 data 2.0.2.4 (build 20261211133450), 1.013 perbaikan teks kartu & gameplay, serta atlas tekstur Secret Technique & UI Lineup terbaru.",
+      "Tetap kompatibel penuh dengan Zenith Launcher v3.1.2. Disarankan perbarui ke Zenith Launcher v3.2.0 di Discord Zenith untuk mendapatkan Mode Adaptif Hotfix & perbaikan APK ringan 261 MB."
     ],
     "en": [
-      "Adapted for the latest game data hotfix 2.0.2.4 (build 20261211133450) on Honor of Kings Ace APK 2.0.1 (code 856397).",
-      "Includes all 1,013 Season 2 card & gameplay text fixes (Farming Order, Triumph, Energy-token cards, Free Roll button) + new 2.0.2.4 string.",
-      "Includes updated Season 2 texture atlas coordinates: all 32 Secret Technique titles (Symphony of Tides, Taotie Apocalypse, etc.), Lineup UI atlas, & Tutorial Keyword badges.",
-      "No Zenith Launcher APK reinstall needed — open the game to lobby, then tap Check Update and Inject Data in Zenith."
+      "Adds the vanilla table SHA index (base_table_shas.json) inside the 2.0.2.4 language pack so Adaptive Hotfix Mode in Zenith Launcher v3.2.0 automatically activates on upcoming small Tencent hotfixes.",
+      "Includes all Season 2 data 2.0.2.4 (build 20261211133450) translations, 1,013 card & gameplay text fixes, and updated Secret Technique & Lineup UI texture atlases.",
+      "Remains fully compatible with Zenith Launcher v3.1.2. Upgrade to Zenith Launcher v3.2.0 on the Zenith Discord for Adaptive Hotfix Mode and the 261 MB lightweight APK fix."
     ]
   }
 }
