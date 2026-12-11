@@ -11,6 +11,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%20%26%20Windows%20PC-818CF8?style=for-the-badge&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce)
 [![Languages](https://img.shields.io/badge/Languages-ID%20%7C%20EN-F5B841?style=for-the-badge&labelColor=0F172A)](#supported-platforms)
 [![Integrity](https://img.shields.io/badge/Integrity-SHA--256%20%E2%80%A2%20.zbe-34D399?style=for-the-badge&labelColor=0F172A)](#verification--integrity)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-F43F5E?style=for-the-badge&labelColor=0F172A)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0F172A)](https://discord.com/invite/zmEwHybzv6)
 
 <p align="center">
@@ -103,6 +104,7 @@ Need help, want to report an untranslated string, or download the latest Launche
 
 - **Discord Server:** [discord.com/invite/zmEwHybzv6](https://discord.com/invite/zmEwHybzv6)
 - **Latest Releases:** [GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases)
+- **License:** [All Rights Reserved](LICENSE) — free for personal use via official Zenith Launcher / Patcher; redistribution or extraction into third-party tools is prohibited.
 
 > [!WARNING]
 > **Disclaimer** — Zenith is an independent, community-made third-party localization project and is not affiliated with or endorsed by Tencent Games or TiMi Studio Group. Modifying client localization data carries inherent risk; use at your own discretion.
