@@ -1,8 +1,8 @@
 {
   "manifestVersion": "6.0",
-  "appVersion": "3.1.2",
-  "buildCode": 29,
-  "updatedAt": "2026-12-11T10:19:03Z",
+  "appVersion": "3.2.0",
+  "buildCode": 30,
+  "updatedAt": "2026-12-11T13:09:05Z",
   "gameApk": {
     "testedVersionCodes": [
       774472,
@@ -469,12 +469,12 @@
     }
   },
   "launcher": {
-    "versionCode": 29,
-    "versionName": "3.1.2",
+    "versionCode": 30,
+    "versionName": "3.2.0",
     "url": "",
     "message": {
-      "id": "Zenith Launcher 3.1.2 WAJIB untuk data terjemahan terbaru; versi lama tidak mendapat update terjemahan lagi. Unduh dari Discord Zenith, pasang menimpa versi lama.",
-      "en": "Zenith Launcher 3.1.2 is REQUIRED for the latest translation data; older versions no longer receive translation updates. Download from the Zenith Discord and install over the old version."
+      "id": "Zenith Launcher 3.2.0 tersedia di Discord Zenith! Baru: Mode Adaptif Hotfix (tetap bisa patch saat hotfix kecil tanpa tunggu update data) & perbaikan APK ringan 261 MB. Unduh dari Discord Zenith, pasang menimpa versi lama.",
+      "en": "Zenith Launcher 3.2.0 is available on the Zenith Discord! New: Adaptive Hotfix Mode (keep translations across small hotfixes automatically) & 261 MB lightweight APK fix. Download from the Zenith Discord and install over the old version."
     }
   },
   "packagesV6": {
@@ -486,7 +486,7 @@
       "compat": {
         "1": {
           "base": "604AD06627F0896A2D1A7606493D30F0F6B370E192E8D2AD26A7EE9F0180C3F5",
-          "installed": "E3557DDB72D89C482A3BDE33B47A3DAE93D752B082410A290665AFE7527F950B",
+          "installed": "F77B5AED4ABA7EA40F17E94C3C7571E865663945994827DB7C08BEE3DFF0EDE6",
           "packageHash": "12774362107656170599",
           "alsoCompatible": [
             "B99E8870B834C162D663223459C6373B62A3A5F3171FAB1E0633DFB8BEBF01EF"
@@ -503,8 +503,8 @@
       "dataVersion": "2.0.2.4",
       "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_id_v3.1.zbe",
       "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_id_v3.1.zbe",
-      "sha256": "B32E50CCFE97A1B9F5F1300F887A24F8021511E0BCFB0C9CA7C039B4B9EADF5F",
-      "sizeBytes": 67769446,
+      "sha256": "38E975B023E0310FB67EC3EA92382E99D85B726352A16D004DDE68FB7E67EC72",
+      "sizeBytes": 67770324,
       "shardsIncluded": [
         "1"
       ],
@@ -516,9 +516,9 @@
       "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
       "bitExactVerified": false,
       "encryption": "zbe-v2",
-      "keyId": "8f1be89db683a41e85cd9572a6b255e4",
+      "keyId": "2dbb8c0b8472fd1dfff13779e8e20d8e",
       "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
-      "plainSha256": "92B80F4F0210C38480C3B50F717235EA67C487EDAF3AC9A01B3CED479B8CB5A9"
+      "plainSha256": "8F66E81EBECD92F26DF477346F162448648BBBA3544451A87FADC5A7B2AA484A"
     },
     "en": {
       "language": "en",
@@ -531,7 +531,7 @@
           "installed": "B99E8870B834C162D663223459C6373B62A3A5F3171FAB1E0633DFB8BEBF01EF",
           "packageHash": "12774362107656170599",
           "alsoCompatible": [
-            "E3557DDB72D89C482A3BDE33B47A3DAE93D752B082410A290665AFE7527F950B"
+            "F77B5AED4ABA7EA40F17E94C3C7571E865663945994827DB7C08BEE3DFF0EDE6"
           ]
         }
       },
@@ -545,8 +545,8 @@
       "dataVersion": "2.0.2.4",
       "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_en_v3.1.zbe",
       "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.1/golden_shards_en_v3.1.zbe",
-      "sha256": "1F66799F5DAA23E4377E300A883BD6C94295C4AE66E0291E0E1B66FD79EE83B7",
-      "sizeBytes": 68209628,
+      "sha256": "18B83853BC7CF932927E898F6703BC9FAA0F20A28B567BFC55889AEEBD27A710",
+      "sizeBytes": 68214059,
       "shardsIncluded": [
         "1"
       ],
@@ -558,9 +558,9 @@
       "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
       "bitExactVerified": false,
       "encryption": "zbe-v2",
-      "keyId": "be8718bd4929ab1ae92853018a27a75e",
+      "keyId": "7fefb4ee687f93c10218d7344dd50a49",
       "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
-      "plainSha256": "D20E50995C5077AD761A2386E9C2C2730E23C0378C7D8A515EA5D5DAEDD001D8"
+      "plainSha256": "3D811202F0CAB9C1E9FAD92DB45965D7A7F9D24806621469D855EADF7667DAC7"
     }
   }
 }
