@@ -1,27 +1,23 @@
 {
   "schema": 1,
-  "version": "2026-12-10",
-  "date": "2026-12-10",
+  "version": "2026-12-11",
+  "date": "2026-12-11",
   "title": {
-    "id": "Zenith 3.1 (10 Des): Season 2 — cocok dengan APK 2.0.1 & data 2.0.1.2",
-    "en": "Zenith 3.1 (Dec 10): Season 2 — matches APK 2.0.1 & game data 2.0.1.2"
+    "id": "Zenith 3.1 (11 Des): Cocok hotfix Season 2 — data 2.0.1.3 (20261210163213)",
+    "en": "Zenith 3.1 (Dec 11): Matches Season 2 hotfix — data 2.0.1.3 (20261210163213)"
   },
   "notes": {
     "id": [
-      "Update Season 2 (10 Des): mendukung penuh APK Honor of Kings Ace 2.0.1 (kode 856397) dan data game 2.0.1.2.",
-      "Pemain yang masih memakai game versi 1.1.1 bertanda tangan Zenith wajib uninstall game lama dulu, pasang APK 2.0.1 resmi, Suntik Patch, unduh data sampai lobi, lalu Suntik Data.",
-      "138 tabel lokalisasi baru Season 2 diaktifkan (paket 4 kini digabung ke paket 1 oleh game): ~99,6% string bersih (ID) & ~99,5% (EN), 0 token {Energy} tersisa.",
-      "3.300+ teks baru Season 2 diterjemahkan (kartu hero/skill/talent/equip S2: Divine & Demon, artefak baru, Black Market Gacha, gelar rank, subteks lobi) + prefab UI paket 19 diperbarui.",
-      "26 tekstur tombol besar lobi & room Season 2 diterjemahkan (MULAI GAME, KONFIRMASI, SIAP, BATAL SIAP, SUPER WEEKEND, LANJUT GAME, dkk.).",
-      "Data bahasa kini terenkripsi (.zbe) melalui Benteng Zenith untuk Launcher 3.1+."
+      "Penyesuaian hotfix data game terbaru 2.0.1.3 (build 20261210163213) untuk APK Honor of Kings Ace 2.0.1 (kode 856397).",
+      "Tidak perlu install ulang APK Zenith maupun game — cukup buka game sampai lobi, lalu di Zenith tekan Cek Update dan Suntik Data.",
+      "Seluruh terjemahan Season 2 tetap lengkap (3.300+ teks baru S2: Divine & Demon, ~99,6% bersih ID & ~99,5% EN, 0 token {Energy}, 26 tombol lobi MULAI GAME / START GAME).",
+      "Data bahasa terenkripsi (.zbe) melalui Benteng Zenith untuk Launcher 3.1+."
     ],
     "en": [
-      "Season 2 update (Dec 10): full support for Honor of Kings Ace APK 2.0.1 (code 856397) and game data 2.0.1.2.",
-      "Players on patched 1.1.1 must uninstall the old game first, install official APK 2.0.1, run Inject Patch, download data to lobby, then run Inject Data.",
-      "138 new Season 2 localization tables enabled (package 4 is now merged into package 1 by the game): ~99.6% clean strings (ID) & ~99.5% (EN), 0 remaining {Energy} tokens.",
-      "3,300+ new Season 2 strings translated (S2: Divine & Demon hero/skill/talent/equip cards, new artifacts, Black Market Gacha, rank titles, lobby subtext) + package 19 UI prefabs updated.",
-      "26 Season 2 lobby & room button textures translated (START GAME, BATTLE TRAINING, CONFIRM, READY UP, SUPER WEEKEND, RESUME GAME, etc.).",
-      "Language data is now encrypted (.zbe) via Zenith Fortress for Launcher 3.1+."
+      "Adapted for the latest game data hotfix 2.0.1.3 (build 20261210163213) on Honor of Kings Ace APK 2.0.1 (code 856397).",
+      "No APK reinstall needed — open the game to the lobby, then tap Check Update and Inject Data in Zenith.",
+      "Full Season 2 translations included (3,300+ S2: Divine & Demon strings, ~99.6% clean ID & ~99.5% EN, 0 {Energy} tokens, 26 lobby/room button textures).",
+      "Language data is encrypted (.zbe) via Zenith Fortress for Launcher 3.1+."
     ]
   }
 }
