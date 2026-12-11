@@ -1,47 +1,45 @@
 {
  "schema": 1,
  "kind": "zenith-pc-catalog",
- "dataSeq": 2026121001,
- "dataVersion": "2026-12-10",
- "label": "10 Des 2026",
+ "dataSeq": 2026121101,
+ "dataVersion": "2026-12-11",
+ "label": "11 Des 2026 (S2 2.0.2.4 + 1.013 Fix)",
  "minPatcher": "3.1",
  "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
- "publishedAt": "2026-12-10T08:28:22Z",
- "releaseTag": "pc-data-2026121001",
+ "publishedAt": "2026-12-11T10:07:01Z",
+ "releaseTag": "pc-data-2026121101",
  "files": {
   "catalog_id.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "f137607b63e1eb03dfeedde48e0cdd3c",
-   "plainSha256": "401f739062b1a4b824285fe9ac2a98fcfb1e1dacdf313bf343b562a7242f7422",
-   "sha256": "EB939DA90474743908B29B5A66EA64DA7812F77240267C5A4D5FF25BC2595556",
-   "sizeBytes": 6309487,
+   "keyId": "26c8b7409d3ee30841afd9f4222e2e98",
+   "plainSha256": "9cdaee79158822b9ebcce75a3dbb92170e519fadaeb5bcbe91469c87af9ef479",
+   "sha256": "F75F670C409A79C0995F7D80AADCB70DD31C3292546F372FEBD48B9C8F833E4D",
+   "sizeBytes": 6394895,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121001/catalog_id.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121101/catalog_id.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_id.json.gz.zbe"
    ]
   },
   "catalog_en.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "f137607b63e1eb03dfeedde48e0cdd3c",
-   "plainSha256": "583b90935ba6eb4a1ca559ae9d55fb68912d0554810d132dc349ee0f162d975f",
-   "sha256": "E638B5535F400BD9C6873D0B2D11D703B43A47828DBD6C01B45C68223D78CA51",
-   "sizeBytes": 6196878,
+   "keyId": "26c8b7409d3ee30841afd9f4222e2e98",
+   "plainSha256": "cb7d92f701655f2671d07439129f3904c043eee1f57086d6cf053c9b2010a316",
+   "sha256": "F7377F694A31D0D87B5FB19373A1F6B7C93F8E156666E204973AAAAE3A6BF42A",
+   "sizeBytes": 6275162,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121001/catalog_en.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121101/catalog_en.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_en.json.gz.zbe"
    ]
   }
  },
  "changelog": {
-  "id": [
-   "Update Season 2 (10 Des 2026): 145 tabel lokalisasi baru paket 1 diaktifkan (+336 ribu baris teks Season 2).",
-   "4.030+ terjemahan baru disinkronkan dari pipeline Android (kartu Hero/Skill/Talent/Equip S2: Divine & Demon, artefak baru, Black Market Gacha, gelar rank, subteks lobi).",
-   "Data katalog PC kini terenkripsi (.zbe) melalui Benteng Zenith untuk Patcher PC v3.1+."
-  ],
-  "en": [
-   "Season 2 update (Dec 10, 2026): 145 new package 1 localization tables enabled (+336k Season 2 text rows).",
-   "4,030+ new translations synced from the Android pipeline (S2: Divine & Demon hero/skill/talent/equip cards, new artifacts, Black Market Gacha, rank titles, lobby subtext).",
-   "PC catalog data is now encrypted (.zbe) via Zenith Fortress for PC Patcher v3.1+."
-  ]
+  "title": {
+   "id": "Data terjemahan 11 Des 2026 (S2 2.0.2.4 + 1.013 Fix)",
+   "en": "Translation data 11 Des 2026 (S2 2.0.2.4 + 1.013 Fix)"
+  },
+  "notes": {
+   "id": [],
+   "en": []
+  }
  }
 }
