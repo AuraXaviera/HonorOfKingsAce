@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": "2026-12-14.1",
+  "date": "2026-12-14",
+  "title": {
+    "id": "Zenith 3.3 (14 Des): Sapu Bersih ID & EN, Kartu Pro-Competitive, Wrap Rapi & UI Anti-Tumpuk",
+    "en": "Zenith 3.3 (Dec 14): Full ID & EN Sweep, Pro-Competitive Cards, Clean Wrap & Anti-Overlap UI"
+  },
+  "notes": {
+    "id": [
+      "Sapu bersih total sisa teks Mandarin Season 2: +4.211 perbaikan Bahasa Indonesia dan +6.032 perbaikan Bahasa Inggris (EN kini 100% setara ID di seluruh kartu, bakat, pencapaian, gelar, event, panduan lineup, dan lobi).",
+      "Mode Kartu Pro-Competitive: sorotan warna otomatis untuk Keyword, Energi/EXP/Lv, Damage/Attack Speed, dan HP/Shield agar efek kartu terbaca dalam sekali lirik.",
+      "Pemenggalan baris kartu presisi: tidak ada lagi kata patah di tengah sambil tetap menjaga ukuran huruf besar dan nyaman dibaca di HP.",
+      "Merapikan seluruh label bertumpuk di Lobi (ikon atas, info bonus menang, misi Yaria), tab faksi Menu Kartu (3K, River, Sunset), Lineup, Toko, dan Career."
+    ],
+    "en": [
+      "Comprehensive Season 2 Chinese text sweep: +4,211 Indonesian fixes and +6,032 English fixes (full EN parity with ID across cards, talents, achievements, titles, events, lineup guides, and lobby menus).",
+      "Pro-Competitive Card Mode: semantic color highlights for Keywords, Energy/EXP/Lv, Damage/Attack Speed, and HP/Shield for instant readability.",
+      "Precision card word-wrapping: eliminates mid-word breaks while keeping card fonts large, crisp, and easy to read on mobile.",
+      "Cleans up overlapping labels across the Lobby, Card faction tabs (3K, River, Sunset), Lineup, Shop, and Career screens."
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "kind": "zenith-pc-catalog",
+ "dataSeq": 2026121402,
+ "dataVersion": "2026-12-13",
+ "label": "14 Des 2026 (Sapu Bersih S2 ID+EN + Pro-Cards)",
+ "minPatcher": "3.1",
+ "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
+ "publishedAt": "2026-12-13T15:30:13Z",
+ "releaseTag": "pc-data-2026121402",
+ "files": {
+  "catalog_id.json.gz": {
+   "encryption": "zbe-v2",
+   "keyId": "c2a7c02ec200b536bc5fbaa3c9bc5157",
+   "plainSha256": "4ab9d7ca64ab3c90de377467917000e175e774957bac88a813e350c2dd18ee94",
+   "sha256": "BAFCAAF76D1DB30F0AB5DA875F07591A5A62AFC27B5C47F6D68223B00EFD41B1",
+   "sizeBytes": 6541253,
+   "urls": [
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121402/catalog_id.json.gz.zbe",
+    "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_id.json.gz.zbe"
+   ]
+  },
+  "catalog_en.json.gz": {
+   "encryption": "zbe-v2",
+   "keyId": "c2a7c02ec200b536bc5fbaa3c9bc5157",
+   "plainSha256": "91712412d2b7baa9efc769a1ec8ce73f93c9eae9d1a67a242dff6b6b850c89ad",
+   "sha256": "02C28F651D3763BE3B2F55505DF7A59CF160C2289B84D0B0EF59C0065B697339",
+   "sizeBytes": 6514659,
+   "urls": [
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121402/catalog_en.json.gz.zbe",
+    "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_en.json.gz.zbe"
+   ]
+  }
+ },
+ "changelog": {
+  "title": {
+   "id": "Pembaruan Besar 14 Des 2026 (Sapu Bersih S2 ID & EN + Kartu Pro-Competitive)",
+   "en": "Major Update Dec 14, 2026 (Full S2 ID & EN Sweep + Pro-Competitive Cards)"
+  },
+  "notes": {
+   "id": [
+    "Sapu bersih ribuan sisa teks Mandarin Season 2 di bahasa Indonesia (+4.211 perbaikan) maupun bahasa Inggris (+6.032 perbaikan) — kartu, efek, pencapaian, gelar, event, panduan lineup, mode permainan, hingga notifikasi lobi.",
+    "Bahasa Inggris kini setara penuh dengan bahasa Indonesia — seluruh kartu, bakat, dan menu Season 2 yang sebelumnya terlewat sudah lengkap.",
+    "Merapikan seluruh teks bertumpuk di Lobi, tab faksi Menu Kartu (3K, River, Sunset), Lineup, Toko, dan Career agar lega dan nyaman dibaca.",
+    "Aplikasi Patcher PC terbaru membawa pewarnaan statistik kartu Pro-Competitive dan pemenggalan kata rapi di batas kata baik untuk game PC maupun jalur USB Android."
+   ],
+   "en": [
+    "Comprehensive Season 2 translation sweep across both Indonesian (+4,211 fixes) and English (+6,032 fixes) — covering cards, effects, achievements, titles, events, lineup guides, game modes, and lobby notices.",
+    "Full English parity with Indonesian — all previously missed Season 2 cards, talents, and menu strings are now complete.",
+    "Fixes overlapping labels across the Lobby, Card faction tabs (3K, River, Sunset), Lineup, Shop, and Career screens for clean readability.",
+    "Updated PC Patcher build also adds Pro-Competitive stat highlighting and clean word-boundary card wrapping for both PC and Android USB patching."
+   ]
+  }
+ }
+}

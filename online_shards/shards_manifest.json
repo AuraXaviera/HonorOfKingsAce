@@ -1,0 +1,566 @@
+{
+  "manifestVersion": "6.0",
+  "appVersion": "3.3.0",
+  "buildCode": 31,
+  "updatedAt": "2026-12-14T00:58:51Z",
+  "gameApk": {
+    "testedVersionCodes": [
+      774472,
+      856397
+    ],
+    "versionName": "2.0.1"
+  },
+  "packages": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards.zip",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v1.8.2/golden_shards.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v1.8.2/golden_shards.zip",
+      "sha256": "2406E216F7E8867685418971B44A1033593E7A78007002367B113A320E197CE8",
+      "sizeBytes": 64316239,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "bitExactVerified": true
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en.zip",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v1.8.2/golden_shards_en.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v1.8.2/golden_shards_en.zip",
+      "sha256": "5628FF9ECC2704B6C134E99D942A5B0929F7B1C70250AD6FBAB0D89CA6AB53B1",
+      "sizeBytes": 64221147,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "bitExactVerified": true
+    }
+  },
+  "packagesV2": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards_id_v2.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "AC9FE305AEF29FA667A5E40B86DDA7DBAE5024797875D91E27E123A32A4C5343",
+          "installed": "D7A8885508011E9A9023774B72CE29D851186E0D2F4988290AC9BA9FFC353278",
+          "packageHash": "6973223835957040453",
+          "alsoCompatible": [
+            "D8C7C942DAB682F3775A64B72F886466535D55BD516508F9103284E8F746A7DA"
+          ]
+        },
+        "4": {
+          "base": "08787C2B6C1F551966A64CB3F3EEF4F68FB8B40F0A357BD36E47A922316065D2",
+          "installed": "6CFE4F63D8153D258D962E5E3C79554EB83E40E061356C3AF4247F65C0464810",
+          "packageHash": "11040464179458596520",
+          "alsoCompatible": [
+            "BE43859CCE16EE892B7AD3A91D969ECD804DA894CD5697A69BA3918223110B70"
+          ]
+        },
+        "10": {
+          "base": "AB001CC6CF74088510D7524220F7D9718F73F042352CF02ACB9BF3B8BE4397C7",
+          "installed": "AB001CC6CF74088510D7524220F7D9718F73F042352CF02ACB9BF3B8BE4397C7",
+          "packageHash": "8410135363256623491",
+          "alsoCompatible": [
+            "AB001CC6CF74088510D7524220F7D9718F73F042352CF02ACB9BF3B8BE4397C7"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261028201401",
+        "version": "1.8.0.1",
+        "sizes": {
+          "1": 38547,
+          "4": 200579
+        }
+      },
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v1.9.11/golden_shards_id_v2.zip",
+      "mirrorUrl": "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/shards/golden_shards_id_v2.zip",
+      "sha256": "FF1C69FC3E297CCA0A66B5420C9A232B505B6A55C6228B851825AA093ABD57C4",
+      "sizeBytes": 62189118,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en_v2.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "AC9FE305AEF29FA667A5E40B86DDA7DBAE5024797875D91E27E123A32A4C5343",
+          "installed": "D8C7C942DAB682F3775A64B72F886466535D55BD516508F9103284E8F746A7DA",
+          "packageHash": "6973223835957040453",
+          "alsoCompatible": [
+            "D7A8885508011E9A9023774B72CE29D851186E0D2F4988290AC9BA9FFC353278"
+          ]
+        },
+        "4": {
+          "base": "08787C2B6C1F551966A64CB3F3EEF4F68FB8B40F0A357BD36E47A922316065D2",
+          "installed": "BE43859CCE16EE892B7AD3A91D969ECD804DA894CD5697A69BA3918223110B70",
+          "packageHash": "11040464179458596520",
+          "alsoCompatible": [
+            "6CFE4F63D8153D258D962E5E3C79554EB83E40E061356C3AF4247F65C0464810"
+          ]
+        },
+        "10": {
+          "base": "AB001CC6CF74088510D7524220F7D9718F73F042352CF02ACB9BF3B8BE4397C7",
+          "installed": "AB001CC6CF74088510D7524220F7D9718F73F042352CF02ACB9BF3B8BE4397C7",
+          "packageHash": "8410135363256623491",
+          "alsoCompatible": [
+            "AB001CC6CF74088510D7524220F7D9718F73F042352CF02ACB9BF3B8BE4397C7"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261028201401",
+        "version": "1.8.0.1",
+        "sizes": {
+          "1": 38547,
+          "4": 200579
+        }
+      },
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v1.9.11/golden_shards_en_v2.zip",
+      "mirrorUrl": "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/shards/golden_shards_en_v2.zip",
+      "sha256": "7A75F23CD42CE4042A0FE0C4DD479C1D979AB05BFAAB67A645B43DA719E40294",
+      "sizeBytes": 62178568,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    }
+  },
+  "packagesV3": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards_id_v3.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "9A079D05BA3178B499CE704AEA84FB1764D0AD0C0260CD48273F7D36E103CB34",
+          "installed": "F3AF2BB33C0335EAB61328A1E18FF5AF7802BA6B8AEAE192AC9FAAB3442BC46C",
+          "packageHash": "17477889714811246107",
+          "alsoCompatible": [
+            "97C9864627CFBAAE4E68EEF3D3D8E5D1A0B6FAA2CB6E8173F0459B168754607C"
+          ]
+        },
+        "4": {
+          "base": "6BDFD6588E6DDA94ECB8595DFD3786F5397CCC624F323D12286471483D027388",
+          "installed": "6BB9759EA104E3A0A7470D477A9AF3FCD11FF348BAA7735411C28C72C085B831",
+          "packageHash": "3003206200471388679",
+          "alsoCompatible": [
+            "177DB621944494458C0E5BAD5FBE6D0D5C493A55E31F24DA62BAE500B2450880"
+          ]
+        },
+        "10": {
+          "base": "C0D351E577C9DF24D827A4B87CA94A0BCE5E76C5D1E168414EF7C426529A5F5B",
+          "installed": "C0D351E577C9DF24D827A4B87CA94A0BCE5E76C5D1E168414EF7C426529A5F5B",
+          "packageHash": "13038163785019277535",
+          "alsoCompatible": [
+            "C0D351E577C9DF24D827A4B87CA94A0BCE5E76C5D1E168414EF7C426529A5F5B"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261112144228",
+        "version": "1.10.1.2",
+        "sizes": {
+          "1": 39674,
+          "4": 201422
+        }
+      },
+      "dataVersion": "1.10.1.2",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.0/golden_shards_id_v3.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.0/golden_shards_id_v3.zip",
+      "sha256": "97472C72C0279CFB5B592E52616E7913A69E5CDE18531692C1231661BDB6AB4D",
+      "sizeBytes": 70927691,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20",
+        "1050016095"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en_v3.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "9A079D05BA3178B499CE704AEA84FB1764D0AD0C0260CD48273F7D36E103CB34",
+          "installed": "97C9864627CFBAAE4E68EEF3D3D8E5D1A0B6FAA2CB6E8173F0459B168754607C",
+          "packageHash": "17477889714811246107",
+          "alsoCompatible": [
+            "F3AF2BB33C0335EAB61328A1E18FF5AF7802BA6B8AEAE192AC9FAAB3442BC46C"
+          ]
+        },
+        "4": {
+          "base": "6BDFD6588E6DDA94ECB8595DFD3786F5397CCC624F323D12286471483D027388",
+          "installed": "177DB621944494458C0E5BAD5FBE6D0D5C493A55E31F24DA62BAE500B2450880",
+          "packageHash": "3003206200471388679",
+          "alsoCompatible": [
+            "6BB9759EA104E3A0A7470D477A9AF3FCD11FF348BAA7735411C28C72C085B831"
+          ]
+        },
+        "10": {
+          "base": "C0D351E577C9DF24D827A4B87CA94A0BCE5E76C5D1E168414EF7C426529A5F5B",
+          "installed": "C0D351E577C9DF24D827A4B87CA94A0BCE5E76C5D1E168414EF7C426529A5F5B",
+          "packageHash": "13038163785019277535",
+          "alsoCompatible": [
+            "C0D351E577C9DF24D827A4B87CA94A0BCE5E76C5D1E168414EF7C426529A5F5B"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261112144228",
+        "version": "1.10.1.2",
+        "sizes": {
+          "1": 39674,
+          "4": 201422
+        }
+      },
+      "dataVersion": "1.10.1.2",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.0/golden_shards_en_v3.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.0/golden_shards_en_v3.zip",
+      "sha256": "BF943AD2CC772908EDD8E2F301A77A3B5BC99CA8B4837974C2C76B3EEBF0E6B4",
+      "sizeBytes": 70944457,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20",
+        "1050016095"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    }
+  },
+  "packagesV4": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards_id_v4.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "F009C0B6A2A00D9CE83D58D3AB7590464752586769A3771234AEBE6D51CA34B3",
+          "installed": "D7BF2DE160AE42DD6C05264E0D0D01466A03F2A1B85D44FBBF8CF4FFCBD38385",
+          "packageHash": "517320197000065767",
+          "alsoCompatible": [
+            "80098A130273B7F631E129A1A962C115EF257605729060F5D64380AEB5019CCF"
+          ]
+        },
+        "4": {
+          "base": "0EE99FC33C279B95E001386B0853A055D258F51BD29323ADD52120F5CE141B84",
+          "installed": "732AF93755E6A697794D8432A899CB12DC201215249FF1EC635757BAC6E78A38",
+          "packageHash": "1844334841009809743",
+          "alsoCompatible": [
+            "9F402774F564A2BB6BAB82C1C3771DA3793C2F20B22CD18A6FC36A575EADD59A"
+          ]
+        },
+        "10": {
+          "base": "B053F8FE28F4B66564DE60D96878D4DD63211D5DDFB0792258818261A6A70C6C",
+          "installed": "B053F8FE28F4B66564DE60D96878D4DD63211D5DDFB0792258818261A6A70C6C",
+          "packageHash": "16863432527671875579",
+          "alsoCompatible": [
+            "B053F8FE28F4B66564DE60D96878D4DD63211D5DDFB0792258818261A6A70C6C"
+          ]
+        }
+      },
+      "dataVersion": "1.11.0.2",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.1/golden_shards_id_v4.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.1/golden_shards_id_v4.zip",
+      "sha256": "A3D44F98716E910DC5D18E40FAB346C220E18B3EE7787A98AAF66611D6E67090",
+      "sizeBytes": 112637556,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20",
+        "1050016095"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en_v4.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "F009C0B6A2A00D9CE83D58D3AB7590464752586769A3771234AEBE6D51CA34B3",
+          "installed": "80098A130273B7F631E129A1A962C115EF257605729060F5D64380AEB5019CCF",
+          "packageHash": "517320197000065767",
+          "alsoCompatible": [
+            "D7BF2DE160AE42DD6C05264E0D0D01466A03F2A1B85D44FBBF8CF4FFCBD38385"
+          ]
+        },
+        "4": {
+          "base": "0EE99FC33C279B95E001386B0853A055D258F51BD29323ADD52120F5CE141B84",
+          "installed": "9F402774F564A2BB6BAB82C1C3771DA3793C2F20B22CD18A6FC36A575EADD59A",
+          "packageHash": "1844334841009809743",
+          "alsoCompatible": [
+            "732AF93755E6A697794D8432A899CB12DC201215249FF1EC635757BAC6E78A38"
+          ]
+        },
+        "10": {
+          "base": "B053F8FE28F4B66564DE60D96878D4DD63211D5DDFB0792258818261A6A70C6C",
+          "installed": "B053F8FE28F4B66564DE60D96878D4DD63211D5DDFB0792258818261A6A70C6C",
+          "packageHash": "16863432527671875579",
+          "alsoCompatible": [
+            "B053F8FE28F4B66564DE60D96878D4DD63211D5DDFB0792258818261A6A70C6C"
+          ]
+        }
+      },
+      "dataVersion": "1.11.0.2",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.1/golden_shards_en_v4.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v2.1/golden_shards_en_v4.zip",
+      "sha256": "B97AA281704A79BB699DEB838FEE9838A9F05E48F807EB01A2BB6DC1CD3B97B0",
+      "sizeBytes": 112656820,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20",
+        "1050016095"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    }
+  },
+  "packagesV5": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards_id_v4.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "12F3FE9000C5DA4DFBDFCD4169F04754F7551E0D0A21644B5DF5F1A19C7BB386",
+          "installed": "8566E6BE40355D574D5DBA9F53C45233DD14F1E17A80F6A8C37D956B9A1F7C61",
+          "packageHash": "18391131484822920199",
+          "alsoCompatible": [
+            "7D4F47CE56814AA69A658EF4C0791A80657B7D32D744454BA2E6040A4B083D7F"
+          ]
+        },
+        "4": {
+          "base": "49891AFB4C94163C6E154FE4DB76B5918501F22CA0424FFD1EA6DFEA1AE5F198",
+          "installed": "C46BD6C00028B943D46BE55B955FB15112527ACC109848F5B04DE1748C968A89",
+          "packageHash": "8324539089216804951",
+          "alsoCompatible": [
+            "4CF828E7AA08DAF680D0FA565EFE7F0BF117E614269C6BFC72E6834B76F0881F"
+          ]
+        },
+        "10": {
+          "base": "FA208179D28D7D284BA063860D79379AE30B7CD7A1AB6F43610296CFD944E5C3",
+          "installed": "FA208179D28D7D284BA063860D79379AE30B7CD7A1AB6F43610296CFD944E5C3",
+          "packageHash": "8359618053587152812",
+          "alsoCompatible": [
+            "FA208179D28D7D284BA063860D79379AE30B7CD7A1AB6F43610296CFD944E5C3"
+          ]
+        }
+      },
+      "dataVersion": "1.12.0.3",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.0/golden_shards_id_v4.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.0/golden_shards_id_v4.zip",
+      "sha256": "1CF66E0988619149B1711D46958C755F0F9F63CDCFB84665A2AFB95D2EBA1F91",
+      "sizeBytes": 124880955,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20",
+        "1050016095"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en_v4.zip",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "12F3FE9000C5DA4DFBDFCD4169F04754F7551E0D0A21644B5DF5F1A19C7BB386",
+          "installed": "7D4F47CE56814AA69A658EF4C0791A80657B7D32D744454BA2E6040A4B083D7F",
+          "packageHash": "18391131484822920199",
+          "alsoCompatible": [
+            "8566E6BE40355D574D5DBA9F53C45233DD14F1E17A80F6A8C37D956B9A1F7C61"
+          ]
+        },
+        "4": {
+          "base": "49891AFB4C94163C6E154FE4DB76B5918501F22CA0424FFD1EA6DFEA1AE5F198",
+          "installed": "4CF828E7AA08DAF680D0FA565EFE7F0BF117E614269C6BFC72E6834B76F0881F",
+          "packageHash": "8324539089216804951",
+          "alsoCompatible": [
+            "C46BD6C00028B943D46BE55B955FB15112527ACC109848F5B04DE1748C968A89"
+          ]
+        },
+        "10": {
+          "base": "FA208179D28D7D284BA063860D79379AE30B7CD7A1AB6F43610296CFD944E5C3",
+          "installed": "FA208179D28D7D284BA063860D79379AE30B7CD7A1AB6F43610296CFD944E5C3",
+          "packageHash": "8359618053587152812",
+          "alsoCompatible": [
+            "FA208179D28D7D284BA063860D79379AE30B7CD7A1AB6F43610296CFD944E5C3"
+          ]
+        }
+      },
+      "dataVersion": "1.12.0.3",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.0/golden_shards_en_v4.zip",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.0/golden_shards_en_v4.zip",
+      "sha256": "00C3CADD19D88750B0D8595F1E24A537F5D3F4B2F223D914177B89A0DACAD143",
+      "sizeBytes": 125162886,
+      "shardsIncluded": [
+        "1",
+        "4",
+        "10"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20",
+        "1050016095"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false
+    }
+  },
+  "launcher": {
+    "versionCode": 31,
+    "versionName": "3.3.0",
+    "url": "",
+    "message": {
+      "id": "WAJIB UPDATE: Zenith Launcher 3.3.0 tersedia di Discord Zenith! Versi lama tidak lagi menerima pembaruan data baru. Baru: Zenith Sense HUD v2, Mode Hemat Memori, Kartu Pro-Competitive & Sapu Bersih ID+EN. Unduh di Discord Zenith, pasang menimpa versi lama.",
+      "en": "REQUIRED UPDATE: Zenith Launcher 3.3.0 is available on the Zenith Discord! Older versions no longer receive new translation updates. New: Zenith Sense HUD v2, Low-Memory Mode, Pro-Competitive Cards & Full ID+EN Sweep. Download from the Zenith Discord and install over the old version."
+    }
+  },
+  "packagesV6": {
+    "id": {
+      "language": "id",
+      "displayName": "Bahasa Indonesia",
+      "fileName": "golden_shards_id_v3.3.zbe",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "604AD06627F0896A2D1A7606493D30F0F6B370E192E8D2AD26A7EE9F0180C3F5",
+          "installed": "062271506D50E74BA67E74F48BFC0A57086C234C9096D18548A1AE068CD439A4",
+          "packageHash": "12774362107656170599",
+          "alsoCompatible": [
+            "4688A64CBCCA299BD81C7686E45D4F625E13757B71A7B9E994AE082121808387"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261211133450",
+        "version": "2.0.2.4",
+        "sizes": {
+          "1": 59391
+        }
+      },
+      "dataVersion": "2.0.2.4",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.3/golden_shards_id_v3.3.zbe",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.3/golden_shards_id_v3.3.zbe",
+      "sha256": "C3B6C20D231D5C31079C3451887F0AED5629D79D2F18A2A93CE721126890986D",
+      "sizeBytes": 68703656,
+      "shardsIncluded": [
+        "1"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false,
+      "encryption": "zbe-v2",
+      "keyId": "c19727bd797077adba9074852f2b595c",
+      "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
+      "plainSha256": "CD0DDA4DA3937F8706CAB8952118D762381E1BF519D96A7E8BCC696F3495D4EA"
+    },
+    "en": {
+      "language": "en",
+      "displayName": "Global English",
+      "fileName": "golden_shards_en_v3.3.zbe",
+      "format": "official-v2",
+      "compat": {
+        "1": {
+          "base": "604AD06627F0896A2D1A7606493D30F0F6B370E192E8D2AD26A7EE9F0180C3F5",
+          "installed": "4688A64CBCCA299BD81C7686E45D4F625E13757B71A7B9E994AE082121808387",
+          "packageHash": "12774362107656170599",
+          "alsoCompatible": [
+            "062271506D50E74BA67E74F48BFC0A57086C234C9096D18548A1AE068CD439A4"
+          ]
+        }
+      },
+      "dataBaseline": {
+        "build": "20261211133450",
+        "version": "2.0.2.4",
+        "sizes": {
+          "1": 59391
+        }
+      },
+      "dataVersion": "2.0.2.4",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.3/golden_shards_en_v3.3.zbe",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.3/golden_shards_en_v3.3.zbe",
+      "sha256": "EF538F5E1C86A154C3580FFB8B91F4B67016F7D85A8530B206A1CCE6BA931929",
+      "sizeBytes": 69079577,
+      "shardsIncluded": [
+        "1"
+      ],
+      "deltaPackages": [
+        "15",
+        "19",
+        "20"
+      ],
+      "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
+      "bitExactVerified": false,
+      "encryption": "zbe-v2",
+      "keyId": "d5df5b6989d69bb53c33409767e3bdd1",
+      "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
+      "plainSha256": "8D8D7BD3A398BB7FDE9FE41AB64D391027ED958EFA0B8524B876024849AF6642"
+    }
+  }
+}

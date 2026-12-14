@@ -1,0 +1,31 @@
+Zenith Localization Suite — Proprietary License (All Rights Reserved)
+Copyright (c) 2026 Zenith Team (AuraXaviera). All Rights Reserved.
+
+1. Permitted Personal Use
+   End users are granted a limited, non-exclusive, non-transferable, revocable
+   license to download and apply the official translation packages distributed
+   in this repository solely for personal, non-commercial use through the
+   official Zenith Launcher (Android) and Zenith Patcher (Windows PC).
+
+2. Prohibited Actions
+   Without prior written permission from the copyright holder, you may NOT:
+   a) Copy, extract, decrypt, decompile, reverse-engineer, or harvest strings,
+      catalogs, glossaries, textures, manifests, or binary shard payloads from
+      this repository or its Releases;
+   b) Repackage, mirror, re-host, or redistribute any translation data or
+      derived datasets in third-party patchers, launchers, apps, websites, or
+      commercial/monetized services;
+   c) Remove, obscure, or alter copyright notices, attribution, or provenance
+      markers embedded in the distributed files.
+
+3. Trademarks & Game Assets
+   "Honor of Kings Ace" (王者万象棋) and all related game assets, names, and
+   trademarks are the exclusive property of Tencent Games and TiMi Studio Group.
+   This license applies strictly to original localization works, manifests,
+   branding assets, and documentation authored by Zenith Team.
+
+4. Disclaimer of Warranty & Limitation of Liability
+   THE TRANSLATION PACKAGES AND MANIFESTS ARE PROVIDED "AS IS", WITHOUT WARRANTY
+   OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+   HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, ACCOUNT PENALTIES, OR OTHER
+   LIABILITY ARISING FROM THE USE OF THIS REPOSITORY.
