@@ -13,6 +13,7 @@
 </p>
 
 [![最新发布](https://img.shields.io/github/v/release/AuraXaviera/HonorOfKingsAce?style=for-the-badge&logo=github&label=%E7%89%88%E6%9C%AC&color=38BDF8&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/AuraXaviera/HonorOfKingsAce?style=for-the-badge&logo=github&label=Stars&color=FBBF24&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce/stargazers)
 [![支持平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Android%20%26%20Windows%20PC-818CF8?style=for-the-badge&labelColor=0F172A)](#支持平台)
 [![翻译覆盖率](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%8E%87-99.99%25%20%E8%8B%B1%E8%AF%AD%20%26%20%E5%8D%B0%E5%B0%BC%E8%AF%AD-F5B841?style=for-the-badge&labelColor=0F172A)](#核心亮点)
 [![加密保护](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E5%8C%85-%E5%8A%A0%E5%AF%86%E5%88%86%E5%8F%91%20%E2%80%A2%20SHA--256-34D399?style=for-the-badge&labelColor=0F172A)](#安全与完整性)
@@ -24,6 +25,7 @@
   面向 <strong>Zenith Launcher (Android)</strong> 与 <strong>Zenith Patcher (Windows PC)</strong> 的高精度<strong>全球英语</strong>与<strong>印度尼西亚语</strong>翻译方案。
 </p>
 
+[效果对比](#效果对比before--after) &nbsp;•&nbsp;
 [核心亮点](#核心亮点) &nbsp;•&nbsp;
 [支持平台](#支持平台) &nbsp;•&nbsp;
 [竞技级卡牌高亮](#竞技级卡牌高亮模式) &nbsp;•&nbsp;
@@ -40,6 +42,18 @@
 **Zenith 本地化套件** 专为 **《王者万象棋》S2 赛季：一念神魔 (Honor of Kings Ace — Season 2: Divine & Demon)** 打造，为海外玩家在 **Android 移动端** 与 **Windows PC 端** 提供清晰、准确、竞技级的**英语**与**印尼语**游戏体验。
 
 所有更新均与当前游戏版本自动校验匹配，全程采用加密数据包分发，并支持随时一键恢复原始游戏文件。
+
+---
+
+## 效果对比（Before & After）
+
+<p align="center">
+  <img src="../assets/cards-before-after.png" alt="S2 赛季卡牌本地化前后对比效果" width="100%" />
+</p>
+
+<p align="center">
+  <sub>原始中文卡牌底标 vs. Zenith 双语精修贴图（覆盖 S1 &amp; S2 共 1,646 张卡牌），安卓与 PC 端原画零损保留。</sub>
+</p>
 
 ---
 
@@ -115,7 +129,11 @@
 如需下载最新客户端、反馈未翻译词条或获取技术支持，请加入我们的社区：
 
 - **Discord 社区：** [discord.com/invite/zmEwHybzv6](https://discord.com/invite/zmEwHybzv6)
+- **反馈未翻译词条或异常：** 欢迎通过 [GitHub Issues](https://github.com/AuraXaviera/HonorOfKingsAce/issues/new/choose) 附上截图提交反馈，我们会持续跟进修正。
 - **版权许可：** [保留所有权利 (All Rights Reserved)](../LICENSE) — 仅限个人通过官方 Zenith Launcher 与 Zenith Patcher 免费使用；严禁提取、解密、抓取或二次分发本项目翻译数据至第三方工具或网站。
+
+> [!TIP]
+> 如果本项目帮到了你，欢迎点击右上角 **⭐ Star** 支持我们，让更多海外玩家轻松畅玩《王者万象棋》！
 
 > [!WARNING]
 > **免责声明** — Zenith 为独立社区维护的第三方本地化项目，与腾讯游戏（Tencent Games）及天美工作室群（TiMi Studio Group）无任何官方关联或背书。修改客户端本地化数据存在一定潜在风险，请用户自行评估并承担相应责任。

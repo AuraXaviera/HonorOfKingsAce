@@ -13,6 +13,7 @@
 </p>
 
 [![Latest Release](https://img.shields.io/github/v/release/AuraXaviera/HonorOfKingsAce?style=for-the-badge&logo=github&label=Release&color=38BDF8&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/AuraXaviera/HonorOfKingsAce?style=for-the-badge&logo=github&label=Stars&color=FBBF24&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce/stargazers)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%26%20Windows%20PC-818CF8?style=for-the-badge&labelColor=0F172A)](#supported-platforms)
 [![Coverage](https://img.shields.io/badge/Coverage-99.99%25%20ID%20%26%20EN-F5B841?style=for-the-badge&labelColor=0F172A)](#key-highlights)
 [![Protection](https://img.shields.io/badge/Packages-Encrypted%20%E2%80%A2%20SHA--256-34D399?style=for-the-badge&labelColor=0F172A)](#security--integrity)
@@ -24,6 +25,7 @@
   High-precision <strong>Global English</strong> &amp; <strong>Bahasa Indonesia</strong> localization for <strong>Zenith Launcher (Android)</strong> and <strong>Zenith Patcher (Windows PC)</strong>.
 </p>
 
+[Showcase](#before--after-showcase) &nbsp;•&nbsp;
 [Highlights](#key-highlights) &nbsp;•&nbsp;
 [Platforms](#supported-platforms) &nbsp;•&nbsp;
 [Pro-Competitive Cards](#pro-competitive-card-mode) &nbsp;•&nbsp;
@@ -40,6 +42,18 @@
 **Zenith Localization Suite** delivers a seamless, pro-grade **English** and **Indonesian** experience for **Honor of Kings Ace — Season 2: Divine & Demon (王者万象棋 S2)** across both **Android** and **Windows PC**.
 
 Designed for clarity in fast-paced matches, every release is automatically verified against the active game build, delivered through encrypted packages, and backed by one-click restore to original game files.
+
+---
+
+## Before & After Showcase
+
+<p align="center">
+  <img src="assets/cards-before-after.png" alt="Before vs After Season 2 Card Localization Showcase (English & Indonesian)" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Original Chinese card badges vs. Zenith localized textures across Season 1 &amp; Season 2 — artwork stays 100% lossless on both Android &amp; PC.</sub>
+</p>
 
 ---
 
@@ -115,7 +129,11 @@ Every release published by **Zenith Team** passes strict automated and physical-
 Need support, want to download the latest builds, or report an issue?
 
 - **Discord Community:** [discord.com/invite/zmEwHybzv6](https://discord.com/invite/zmEwHybzv6)
+- **Found Leftover Chinese or a Bug?** [Open a quick report on GitHub Issues](https://github.com/AuraXaviera/HonorOfKingsAce/issues/new/choose) with a screenshot — we patch reported strings continuously.
 - **License:** [All Rights Reserved](LICENSE) — Free for personal use via official Zenith Launcher & Zenith Patcher. Extracting, decrypting, scraping, or redistributing translation assets in third-party tools or websites is strictly prohibited.
+
+> [!TIP]
+> Enjoying **Honor of Kings Ace** in English or Indonesian? Give this repository a **⭐ Star** at the top-right so more global players can discover the project!
 
 > [!WARNING]
 > **Disclaimer** — Zenith is an independent, community-built localization project and is not affiliated with or endorsed by Tencent Games or TiMi Studio Group. Modifying client localization files carries inherent risk; use at your own discretion.

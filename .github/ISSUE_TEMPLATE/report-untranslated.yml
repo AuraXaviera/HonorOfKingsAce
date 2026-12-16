@@ -1,0 +1,45 @@
+name: 🌐 Report Untranslated Text / Typo (Lapor Sisa Mandarin)
+description: Found leftover Chinese text, awkward wording, or overlapping UI? Attach a screenshot so we can fix it!
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us keep **Zenith Localization Suite** at 99.99% parity!
+        Please attach a clear screenshot so we can locate and fix the exact text or card texture quickly.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android (Zenith Launcher)
+        - Windows PC (Zenith Patcher)
+        - Both Android & PC
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language Pack (Bahasa)
+      options:
+        - English (Global)
+        - Bahasa Indonesia
+        - Both EN & ID
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Launcher / Patcher Version
+      placeholder: "e.g. Zenith Launcher v3.3.0 / Zenith Patcher v3.1"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Where did you see it? + Screenshot
+      description: Drag & drop your screenshot below and briefly mention the menu/card name.
+      placeholder: "e.g. Match shop — bottom badge on Daji card or tooltip text..."
+    validations:
+      required: true

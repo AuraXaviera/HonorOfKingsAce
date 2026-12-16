@@ -13,6 +13,7 @@
 </p>
 
 [![Rilis Terbaru](https://img.shields.io/github/v/release/AuraXaviera/HonorOfKingsAce?style=for-the-badge&logo=github&label=Rilis&color=38BDF8&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/AuraXaviera/HonorOfKingsAce?style=for-the-badge&logo=github&label=Bintang&color=FBBF24&labelColor=0F172A)](https://github.com/AuraXaviera/HonorOfKingsAce/stargazers)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%26%20Windows%20PC-818CF8?style=for-the-badge&labelColor=0F172A)](#platform-yang-didukung)
 [![Cakupan](https://img.shields.io/badge/Cakupan-99.99%25%20ID%20%26%20EN-F5B841?style=for-the-badge&labelColor=0F172A)](#fitur-unggulan)
 [![Proteksi](https://img.shields.io/badge/Paket-Terenkripsi%20%E2%80%A2%20SHA--256-34D399?style=for-the-badge&labelColor=0F172A)](#keamanan--integritas)
@@ -24,6 +25,7 @@
   Terjemahan <strong>Bahasa Indonesia</strong> &amp; <strong>Bahasa Inggris</strong> berpresisi tinggi untuk <strong>Zenith Launcher (Android)</strong> dan <strong>Zenith Patcher (Windows PC)</strong>.
 </p>
 
+[Perbandingan Visual](#perbandingan-visual-before--after) &nbsp;•&nbsp;
 [Fitur Unggulan](#fitur-unggulan) &nbsp;•&nbsp;
 [Platform](#platform-yang-didukung) &nbsp;•&nbsp;
 [Mode Kartu Pro](#mode-kartu-pro-competitive) &nbsp;•&nbsp;
@@ -40,6 +42,18 @@
 **Zenith Localization Suite** menghadirkan pengalaman **Bahasa Indonesia** dan **Bahasa Inggris** kelas kompetitif untuk **Honor of Kings Ace — Season 2: Divine & Demon (王者万象棋 S2)** di **Android** maupun **Windows PC**.
 
 Dirancang agar setiap informasi pertandingan terbaca seketika, seluruh pembaruan diverifikasi secara otomatis terhadap versi game aktif, dikirim dalam bentuk paket terenkripsi, dan dilengkapi pemulihan satu klik ke kondisi asli.
+
+---
+
+## Perbandingan Visual (Before & After)
+
+<p align="center">
+  <img src="../assets/cards-before-after.png" alt="Perbandingan Before vs After Tekstur Kartu Season 2 (Bahasa Indonesia & Inggris)" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Label bawah kartu asli Mandarin vs. hasil lokalisasi Zenith Season 1 &amp; Season 2 — ilustrasi hero tetap 100% utuh di Android maupun PC.</sub>
+</p>
 
 ---
 
@@ -115,7 +129,11 @@ Setiap rilis **Zenith Team** melewati rangkaian pengujian ketat sebelum dibagika
 Butuh bantuan, ingin mengunduh versi terbaru, atau melaporkan sisa teks?
 
 - **Server Discord:** [discord.com/invite/zmEwHybzv6](https://discord.com/invite/zmEwHybzv6)
+- **Menemukan Sisa Mandarin atau Bug?** [Laporkan langsung lewat GitHub Issues](https://github.com/AuraXaviera/HonorOfKingsAce/issues/new/choose) beserta screenshot — setiap laporan akan segera kami perbaiki.
 - **Lisensi:** [All Rights Reserved](../LICENSE) — Gratis untuk penggunaan pribadi melalui Zenith Launcher & Zenith Patcher resmi. Menyalin, mengekstrak, mendekripsi, atau mendistribusikan ulang data terjemahan ke alat/situs pihak ketiga dilarang keras.
+
+> [!TIP]
+> Terbantu main **Honor of Kings Ace** pakai Bahasa Indonesia / Inggris? Bantu klik **⭐ Star** di pojok kanan atas supaya makin banyak pemain menemukan proyek ini!
 
 > [!WARNING]
 > **Penafian** — Zenith adalah proyek lokalisasi komunitas independen dan tidak berafiliasi dengan ataupun didukung oleh Tencent Games maupun TiMi Studio Group. Modifikasi data lokalisasi pihak ketiga memiliki risiko bawaan; gunakan secara bijak atas keputusan sendiri.

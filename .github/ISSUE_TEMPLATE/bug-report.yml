@@ -1,0 +1,35 @@
+name: 🐛 Bug / Installation Issue (Laporan Error)
+description: Report a crash, failed injection, or patcher problem.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android (Zenith Launcher)
+        - Windows PC (Zenith Patcher)
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device & OS Version
+      placeholder: "e.g. Poco X6 Pro (Android 14) / Windows 11 64-bit"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Zenith & Game Version
+      placeholder: "e.g. Zenith Launcher v3.3.0 • HoK Ace 2.0.1"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? (Attach screenshot / log if available)
+      placeholder: "Describe the steps and any error message shown..."
+    validations:
+      required: true
