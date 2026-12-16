@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "2026-12-14.1",
-  "date": "2026-12-14",
+  "version": "2026-12-16.1",
+  "date": "2026-12-16",
   "title": {
-    "id": "Zenith 3.3 (14 Des): Sapu Bersih ID & EN, Kartu Pro-Competitive, Wrap Rapi & UI Anti-Tumpuk",
-    "en": "Zenith 3.3 (Dec 14): Full ID & EN Sweep, Pro-Competitive Cards, Clean Wrap & Anti-Overlap UI"
+    "id": "Zenith 3.4 (16 Des): 1.646 Kartu S2 Bebas Mandarin, Unduhan Cuma 39 MB & Sapu Bersih Memori",
+    "en": "Zenith 3.4 (Dec 16): 1,646 Localized S2 Cards, 39 MB Ultra-Light Download & Storage Cleaner"
   },
   "notes": {
     "id": [
-      "Sapu bersih total sisa teks Mandarin Season 2: +4.211 perbaikan Bahasa Indonesia dan +6.032 perbaikan Bahasa Inggris (EN kini 100% setara ID di seluruh kartu, bakat, pencapaian, gelar, event, panduan lineup, dan lobi).",
-      "Mode Kartu Pro-Competitive: sorotan warna otomatis untuk Keyword, Energi/EXP/Lv, Damage/Attack Speed, dan HP/Shield agar efek kartu terbaca dalam sekali lirik.",
-      "Pemenggalan baris kartu presisi: tidak ada lagi kata patah di tengah sambil tetap menjaga ukuran huruf besar dan nyaman dibaca di HP.",
-      "Merapikan seluruh label bertumpuk di Lobi (ikon atas, info bonus menang, misi Yaria), tab faksi Menu Kartu (3K, River, Sunset), Lineup, Toko, dan Career."
+      "1.646 label bawah kartu Season 1 & 2 (seluruh faksi bar/emas AWAKENED, Efek, Talent, Skill, Gear, Kontestan, Secret Tech, Paket Kartu, Diamond Frenzy, Resource, Misi) kini 100% berbahasa Indonesia & Inggris.",
+      "Arsitektur baru On-Device Card Patcher (native ARM64): ukuran unduhan bahasa anjlok 87% jadi hanya ~39 MB, proses tambal 1.646 kartu di HP cuma ~3,5 detik, tahan hotfix kecil, dan Pulihkan Data 100% identik asli.",
+      "Pilihan Mode Kartu Penuh (1.646 kartu) vs Hemat (645 kartu utama Hero & Efek, hemat >210 MB ruang HP) + Sapu Bersih Memori Zenith 1-klik & Auto-Prune shard lama di tab Atur.",
+      "Perbaikan teks EN & tooltip kata kunci (laporan EvoKaneki): Info, Not supported, Tactician seragam, tooltip ringkas anti pecah kata, serta warna biru keyword Initiate & Craft."
     ],
     "en": [
-      "Comprehensive Season 2 Chinese text sweep: +4,211 Indonesian fixes and +6,032 English fixes (full EN parity with ID across cards, talents, achievements, titles, events, lineup guides, and lobby menus).",
-      "Pro-Competitive Card Mode: semantic color highlights for Keywords, Energy/EXP/Lv, Damage/Attack Speed, and HP/Shield for instant readability.",
-      "Precision card word-wrapping: eliminates mid-word breaks while keeping card fonts large, crisp, and easy to read on mobile.",
-      "Cleans up overlapping labels across the Lobby, Card faction tabs (3K, River, Sunset), Lineup, Shop, and Career screens."
+      "1,646 Season 1 & 2 card bottom badges (all faction bars & Awakened Gold cards, Effect, Talent, Skill, Gear, Tactician, Secret Tech, Card Pack, Diamond Frenzy, Resource, Mission) fully localized in English & Indonesian.",
+      "New native ARM64 On-Device Card Patcher: shrinks language pack downloads by 87% to ~39 MB, patches all 1,646 cards directly on-device in ~3.5s, resilient to minor hotfixes, with 100% bit-exact vanilla restore.",
+      "Full (1,646 cards) vs Lite (645 core Hero & Effect cards, saves >210 MB storage) selector + 1-click Zenith Storage Cleaner & automatic old-shard pruning in Settings.",
+      "English polish & keyword tooltips: fixed Info, Not supported, unified Tactician terminology, cleaner non-breaking tooltips, and Pro-Card Sky Blue highlight for Initiate & Craft."
     ]
   }
 }
