@@ -3,23 +3,23 @@
   "version": "2026-12-17.1",
   "date": "2026-12-17",
   "title": {
-    "id": "Update Data Game 2.1.0.1 (17 Des): +193 Teks Baru & 1.684 Kartu S1+S2",
-    "en": "Game Data Update 2.1.0.1 (Dec 17): +193 New Strings & 1,684 S1+S2 Cards"
+    "id": "Update Data Game 2.1.0.1 (17 Des): Teks Baru & 1.684 Kartu S1+S2",
+    "en": "Game Data Update 2.1.0.1 (Dec 17): New Content & 1,684 S1+S2 Cards"
   },
   "notes": {
     "id": [
-      "Dukungan penuh update game Honor of Kings Ace 2.1.0.1 (build 20261216141108) — paket 1, 10, 15, 19, & 20 dibangun ulang di atas data terbaru.",
-      "Zenith Launcher v3.4.1 (Anti-Balik-Mandarin MULAI MATCH): 26 tombol besar lobi & room paket 19 kini ditambal langsung di HP berdasarkan file_hash via libzcardpatch.so (19_btn_380.zcp + 19_btn_445.zcp) — 100% kebal beda varian HP, update bertahap, & hotfix!",
-      "+193 teks baru diterjemahkan penuh (ID & EN): event Super Weekend, River Party, Loopy Blind Box, Cat Space Station, Supreme Call Ying Lu, rework Nezha / Wang Zhaojun / Nuwa / Sakeer, Kartu Proteksi Poin, Team Carry, & panduan lineup; plus perapian label bertumpuk Event 7 Hari ('Siap klaim') & Room ('Tidak ada teman cocok').",
-      "+38 kartu Season 2 baru ditambahkan ke On-Device Card Patcher (total 1.684 kartu S1+S2 bebas Mandarin; Mode Penuh & Hemat tetap ringan ~59 MB!).",
-      "Hook word-wrap Season 2 (TypePreLoad paket 10) disesuaikan untuk bytecode LuaT 2.1.0.1 — 0 kebocoran bahasa, 0 token tersisa, guard lolos 100%."
+      "Dukungan penuh update game Honor of Kings Ace 2.1.0.1 — seluruh terjemahan diperbarui untuk versi terbaru.",
+      "Zenith Launcher v3.4.1: fix permanen tombol utama lobi & room (MULAI GAME, MULAI MATCH, dll.) agar tidak balik bahasa Mandarin di berbagai tipe HP maupun setelah hotfix, serta stabil di Android 14–16.",
+      "Terjemahan lengkap konten baru (ID & EN): event Super Weekend, River Party, Loopy Blind Box, Cat Space Station, Supreme Call Ying Lu, rework Nezha / Wang Zhaojun / Nuwa / Sakeer, Kartu Proteksi Poin, Team Carry, & panduan lineup.",
+      "Perapian teks bertumpuk pada Event 7 Hari ('Siap klaim') & menu Room ('Tidak ada teman cocok').",
+      "+38 kartu Season 2 baru ditambahkan (total 1.684 kartu S1+S2 bebas Mandarin; mendukung Mode Penuh & Hemat) disertai perbaikan pemenggalan baris teks."
     ],
     "en": [
-      "Full support for Honor of Kings Ace game update 2.1.0.1 (build 20261216141108) — packages 1, 10, 15, 19, & 20 rebuilt on clean latest base.",
-      "Zenith Launcher v3.4.1 (Variant-Proof START GAME / START MATCH): all 26 Season 2 lobby & room buttons in package 19 are now patched directly on-device by file_hash via libzcardpatch.so — 100% immune to device variant mismatches & hotfixes!",
-      "+193 new strings translated (EN & ID): Super Weekend perks, River Party, Loopy Blind Box, Cat Space Station, Ying Lu Supreme Call, Nezha / Wang Zhaojun / Nuwa / Sakeer reworks, Score Protection, Team Carry, & lineup guides; plus shortened overlapping 7-Day Event ('Claimable') & Room ('No matching friends') labels.",
-      "+38 new Season 2 cards added to the On-Device Card Patcher (1,684 localized S1+S2 cards total; Full & Lite modes supported).",
-      "Season 2 word-wrap hook (package 10 TypePreLoad) updated for 2.1.0.1 LuaT bytecode — 0 language leaks, 0 leftover tokens, guard 100% pass."
+      "Full support for Honor of Kings Ace game update 2.1.0.1 — all localizations updated for the latest version.",
+      "Zenith Launcher v3.4.1: permanent fix for lobby & room action buttons (START GAME, START MATCH, etc.) across different devices and hotfixes, with improved Android 14–16 stability.",
+      "Complete new content localization (EN & ID): Super Weekend perks, River Party, Loopy Blind Box, Cat Space Station, Ying Lu Supreme Call, Nezha / Wang Zhaojun / Nuwa / Sakeer reworks, Score Protection, Team Carry, & lineup guides.",
+      "Polished overlapping 7-Day Event ('Claimable') & Room ('No matching friends') UI labels.",
+      "+38 new Season 2 cards added (1,684 localized S1+S2 cards total; Full & Lite modes supported) along with improved text line wrapping."
     ]
   }
 }

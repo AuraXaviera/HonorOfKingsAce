@@ -75,11 +75,11 @@ Official installers for both Android and Windows PC are available directly on **
 
 - **99.99% Full Parity (English & Indonesian)** — Complete localization of Heroes, Cards, Skills, Talents, Equipment, Artifacts, Synergies, Achievements, Titles, Events, Lineup Guides, Lobby UI, and localized lobby/room action graphics (`START GAME` / `MULAI GAME`, Ready, Confirm, etc.).
 - **1,684 Localized Season 1 & 2 Card Textures** — All faction bars & Awakened Gold cards (`The First Lands`, `Heluo`, `Riverlands`, `Three Kingdoms`, `Zhulu`, `Sunset Sea`, `Mecha`) plus `Effect`, `Talent`, `Skill`, `Gear`, `Tactician`/`Kontestan`, `Secret Tech`, `Card Pack`, `Diamond Frenzy`, `Resource`, and `Mission`.
-- **Native ARM64 On-Device Card & Lobby Button Patcher (Android `v3.4.1`)** — Patches **1,684 cards** & all **26 Season 2 lobby/room buttons** (`START GAME` / `MULAI GAME`, `START MATCH` / `MULAI MATCH`) directly on-device by `file_hash` (100% immune to device variant mismatches & hotfixes, SELinux-safe Android 14–16), with **Full** vs **Lite** card modes.
+- **Smart Card & Lobby Button Localization (Android `v3.4.1`)** — Localizes **1,684 cards** & major **Season 2 lobby/room buttons** (`START GAME` / `MULAI GAME`, `START MATCH` / `MULAI MATCH`) reliably across devices, updates, and hotfixes on Android 9–16, with **Full** vs **Lite** card modes.
 - **1-Click Storage Cleaner & Auto-Prune (Android `v3.4.1`)** — Automatically removes outdated shard caches on startup and includes a safe 1-click **Deep Clean** tool in Settings without touching restore backups.
 - **Pro-Competitive Card Highlighting & Anti-Break Wrapping** — High-contrast semantic coloring for Keywords, Economy, Offense, and Defense stats paired with clean line wrapping that eliminates awkward mid-word splits.
 - **Zenith Sense HUD v2 (Android)** — Floating in-game tactical overlay featuring **32 Season 2 Official Lineups** (`4×7` board), interactive **Synergy Finder**, **13-Keyword & Color Legend Dictionary**, and 3-level opacity control.
-- **In-Place PC Patching (`v3.3`, +0 MB Growth)** — Patches all **1,531 Season 2 cards** + **26 Season 2 PC lobby buttons** directly in-place on Windows PC with Season 2 `TypePreLoad` word-wrap and instant EN ↔ ID switching.
+- **Zero-Bloat PC Patching (`v3.3`, +0 MB Growth)** — Localizes **1,684 Season 1 & 2 cards** + **Season 2 PC lobby buttons** on Windows PC with clean text wrapping and instant EN ↔ ID switching.
 
 ---
 
@@ -100,11 +100,11 @@ Card descriptions are automatically styled with native high-contrast colors for 
 
 | Feature | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Latest Version** | **`v3.4.1`** *(Variant-proof buttons + cards)* | **`v3.3`** *(Online data sync + S2 buttons)* |
+| **Latest Version** | **`v3.4.1`** *(Consistent buttons + cards)* | **`v3.3`** *(Online data sync + S2 lobby buttons)* |
 | **Target Client** | Honor of Kings Ace Android (`Season 2 • 2.1.0.1`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.1.0.1`) |
 | **Requirements** | Android 9+ (`arm64-v8a`, Zero-Root) | Windows 10 / 11 (64-bit) |
 | **Languages** | Global English (`EN`) & Bahasa Indonesia (`ID`) | Global English (`EN`) & Bahasa Indonesia (`ID`) |
-| **Card Textures** | **1,684 Cards** (On-Device Full / Lite mode) | **1,684 Cards** + **26 Lobby Buttons** (In-Place) |
+| **Card Textures** | **1,684 Cards** (Full / Lite mode) | **1,684 Cards** + **Lobby Buttons** |
 | **Signature Extras** | **Zenith Sense HUD v2**, Storage Cleaner, Adaptive Hotfix | Auto Directory Detect, One-Click Restore, **Android USB Mode** |
 
 ---
@@ -116,7 +116,7 @@ Every release published by **Zenith Team** passes strict automated and physical-
 1. **Encrypted Package Delivery** — All active translation packages are distributed exclusively in encrypted form and verified before application. Plaintext translation datasets are not exposed publicly.
 2. **Cryptographic Verification** — Clients validate full **SHA-256** integrity checksums on every download before modifying local files.
 3. **100% Bit-Exact Restore** — Both Android and PC store verified undo snapshots so original game files can be restored byte-for-byte at any time.
-4. **Hardware-Verified Releases** — Every update is tested end-to-end on physical Android hardware (`SELinux Enforcing`) and live Windows PC clients with zero startup errors.
+4. **Hardware-Verified Releases** — Every update is tested end-to-end on real Android phones and live Windows PC clients before going public.
 
 ---
 

@@ -75,11 +75,11 @@ Installer resmi untuk Android dan Windows PC tersedia langsung di **[GitHub Rele
 
 - **Cakupan 99,99% Setara Penuh (ID & EN)** — Mencakup Hero, Kartu, Skill, Bakat, Equipment, Artefak, Sinergi, Pencapaian, Gelar, Event, Panduan Lineup, menu Lobi, serta grafis tombol utama (`MULAI GAME` / `START GAME`, Siap, Konfirmasi, dll.).
 - **1.684 Label Kartu Season 1 & 2 Bebas Mandarin** — Seluruh faksi (bar datar & kartu emas AWAKENED: `The First Lands`, `Heluo`, `Riverlands`, `Three Kingdoms`, `Zhulu`, `Sunset Sea`, `Mecha`) plus `Efek`, `Talent`, `Skill`, `Gear`, `Kontestan`/`Tactician`, `Secret Tech`, `Paket Kartu`, `Diamond Frenzy`, `Resource`, dan `Misi`.
-- **On-Device Card & Lobby Button Patcher ARM64 (Android `v3.4.1`)** — Menambal **1.684 kartu** & seluruh **26 tombol lobi/room** (`MULAI GAME` / `MULAI MATCH`) langsung di HP berdasarkan `file_hash` (100% kebal beda varian HP & hotfix, aman SELinux Android 14–16), dengan opsi **Mode Penuh** vs **Hemat**.
+- **Lokalisasi Kartu & Tombol Lobi Stabil (Android `v3.4.1`)** — Menerjemahkan **1.684 kartu** & **tombol utama lobi/room Season 2** (`MULAI GAME` / `MULAI MATCH`) secara konsisten di berbagai tipe HP, update bertahap, dan hotfix (Android 9–16), dengan opsi **Mode Penuh** vs **Hemat**.
 - **Sapu Bersih Memori 1-Klik & Auto-Prune (Android `v3.4.1`)** — Membersihkan otomatis berkas shard usang saat aplikasi dibuka plus tombol **Sapu Bersih** aman yang tidak menyentuh backup pemulihan.
 - **Mode Kartu Pro-Competitive & Anti Kata Patah** — Pewarnaan semantik kontras tinggi untuk Keyword, stat Ekonomi, Serangan, dan Pertahanan disertai pemenggalan baris presisi agar kata tidak patah di tengah.
 - **Zenith Sense HUD v2 (Android)** — Overlay taktis melayang saat bermain berisi **32 Lineup Resmi Season 2** (`4×7` mini-board), **Cek Sinergi** interaktif, **Kamus 13 Keyword & Legenda Warna**, dan kontrol transparansi 3 tingkat.
-- **Patching In-Place PC (`v3.3`, +0 MB)** — Menambal seluruh **1.531 kartu S2** + **26 tombol lobi S2 PC** langsung *in-place* di Windows PC dengan word-wrap S2 `TypePreLoad` dan ganti bahasa ID ↔ EN instan.
+- **Patching PC Tanpa Bengkak Memori (`v3.3`, +0 MB)** — Menerjemahkan **1.684 kartu S1+S2** + **tombol lobi S2 PC** dengan pemenggalan baris teks yang rapi dan ganti bahasa ID ↔ EN instan.
 
 ---
 
@@ -100,11 +100,11 @@ Deskripsi kartu diberi sorotan warna kontras tinggi agar mudah dibaca di tengah 
 
 | Fitur | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Versi Terbaru** | **`v3.4.1`** *(Tombol & kartu kebal varian)* | **`v3.3`** *(Sinkron online + 26 tombol S2)* |
+| **Versi Terbaru** | **`v3.4.1`** *(Tombol & kartu stabil di semua HP)* | **`v3.3`** *(Sinkron online + tombol lobi S2)* |
 | **Target Game** | Honor of Kings Ace Android (`Season 2 • 2.1.0.1`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.1.0.1`) |
 | **Kebutuhan** | Android 9+ (`arm64-v8a`, Tanpa Root) | Windows 10 / 11 (64-bit) |
 | **Bahasa** | Bahasa Indonesia (`ID`) & Bahasa Inggris (`EN`) | Bahasa Indonesia (`ID`) & Bahasa Inggris (`EN`) |
-| **Tekstur Kartu** | **1.684 Kartu** (On-Device Penuh / Hemat) | **1.684 Kartu** + **26 Tombol Lobi** (In-Place) |
+| **Tekstur Kartu** | **1.684 Kartu** (Mode Penuh / Hemat) | **1.684 Kartu** + **Tombol Lobi** |
 | **Keunggulan** | **Zenith Sense HUD v2**, Sapu Bersih Memori, Adaptif Hotfix | Deteksi Folder Otomatis, Pulihkan 1 Klik, **Mode USB Android** |
 
 ---
@@ -116,7 +116,7 @@ Setiap rilis **Zenith Team** melewati rangkaian pengujian ketat sebelum dibagika
 1. **Distribusi Paket Terenkripsi** — Seluruh paket data bahasa aktif didistribusikan secara terenkripsi dan tervalidasi; berkas terjemahan mentah tidak dibuka untuk umum.
 2. **Verifikasi Kriptografi** — Aplikasi memverifikasi sidik **SHA-256** penuh pada setiap unduhan sebelum memodifikasi berkas lokal.
 3. **Pemulihan 100% Identik Asli** — Baik Android maupun PC menyimpan snapshot undo terverifikasi agar berkas asli game bisa dikembalikan persis byte-demi-byte kapan saja.
-4. **Teruji di Perangkat Nyata** — Setiap pembaruan diuji langsung pada HP Android fisik (`SELinux Enforcing`) dan klien PC Windows aktif tanpa error.
+4. **Teruji di Perangkat Nyata** — Setiap pembaruan diuji langsung pada HP Android dan klien PC Windows aktif sebelum dirilis ke publik.
 
 ---
 
