@@ -51,8 +51,8 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 
 | 平台 | 最新版本 | 下载入口 |
 | :--- | :--- | :--- |
-| 📱 **Android（免 Root）** | **Zenith Launcher `v3.4.0`** | [前往 GitHub Releases 下载 APK](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
-| 🖥️ **Windows PC（WeGame / WXQ）** | **Zenith Patcher `v3.2`** | [前往 GitHub Releases 下载 EXE](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android（免 Root）** | **Zenith Launcher `v3.4.1`** | [前往 GitHub Releases 下载 APK](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 🖥️ **Windows PC（WeGame / WXQ）** | **Zenith Patcher `v3.3`** | [前往 GitHub Releases 下载 EXE](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
 > **需要完整图文安装教程？** 详细安装步骤、常见问题排查与最新热更通知均发布在官方 **[Discord 社区](https://discord.com/invite/zmEwHybzv6)**。
@@ -66,7 +66,7 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 </p>
 
 <p align="center">
-  <sub>原始中文卡牌底标 vs. Zenith 双语精修贴图（覆盖 S1 &amp; S2 共 1,646 张卡牌），安卓与 PC 端原画零损保留。</sub>
+  <sub>原始中文卡牌底标 vs. Zenith 双语精修贴图（覆盖 S1 &amp; S2 共 1,684 张卡牌），安卓与 PC 端原画零损保留。</sub>
 </p>
 
 ---
@@ -74,12 +74,12 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 ## 核心亮点
 
 - **99.99% 双语全覆盖（英语 & 印尼语同步完整）** — 全面涵盖英雄、卡牌、技能、天赋、装备、神器、羁绊、成就、称号、活动、阵容推荐、大厅界面及核心操作按钮贴图（`START GAME` / `MULAI GAME`、准备、确认等）。
-- **1,646 张 S1 & S2 卡牌底标全贴图本地化** — 覆盖所有常规与觉醒金卡阵营底标（`The First Lands`、`Heluo`、`Riverlands`、`Three Kingdoms`、`Zhulu`、`Sunset Sea`、`Mecha`）以及效果、天赋、技能、装备、棋手、秘技、卡包、钻石狂潮、资源与任务卡牌。
-- **原生 ARM64 端侧卡牌引擎（Android `v3.4.0`）** — 语言数据包体积直降 **87% 至 ~39 MB**，手机端 **~3.5 秒**直接完成 1,646 张卡牌替换，支持小热更自适应，并在设置中提供**完整版（1,646 张）**与**轻量版（645 张核心卡）**自由切换。
-- **一键清理存储空间与自动瘦身（Android `v3.4.0`）** — 启动自动清理旧版缓存，并提供安全的一键深度清理功能（保留原始还原备份）。
+- **1,684 张 S1 & S2 卡牌底标全贴图本地化** — 覆盖所有常规与觉醒金卡阵营底标（`The First Lands`、`Heluo`、`Riverlands`、`Three Kingdoms`、`Zhulu`、`Sunset Sea`、`Mecha`）以及效果、天赋、技能、装备、棋手、秘技、卡包、钻石狂潮、资源与任务卡牌。
+- **原生 ARM64 端侧卡牌与大厅按钮引擎（Android `v3.4.1`）** — 直接按 `file_hash` 在手机端修补 **1,684 张卡牌**与全部 **26 个 S2 大厅/匹配按钮**（彻底免疫不同机型包体差异与热更回退，兼容 Android 14–16 SELinux），支持完整版与轻量版切换。
+- **一键清理存储空间与自动瘦身（Android `v3.4.1`）** — 启动自动清理旧版缓存，并提供安全的一键深度清理功能（保留原始还原备份）。
 - **竞技级卡牌语义高亮 & 防断词排版** — 自动为关键词、经济、输出与防御属性着色，同时彻底修复行尾断词。
 - **Zenith Sense HUD v2 战术浮窗（Android）** — 内置 **32 套 S2 官方阵容**（`4×7` 站位盘）、交互式**羁绊检索器**及 **13 个关键词配色图鉴**。
-- **PC 端原地无损修补（`v3.2`，+0 MB 增量）** — 全部 1,493 张 S2 卡牌原地 LZ4 写入，游戏目录零膨胀，支持英/印尼语无缝切换。
+- **PC 端原地无损修补（`v3.3`，+0 MB 增量）** — 全部 **1,531 张 S2 卡牌**与 **26 个 PC 大厅按钮**原地写入，新增 S2 `TypePreLoad` 防断词，支持英/印尼语无缝切换。
 
 ---
 
@@ -100,11 +100,11 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 
 | 特性 | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **最新版本** | **`v3.4.0`** *（~39 MB 轻量加密数据包）* | **`v3.2`** *（支持在线数据同步）* |
-| **适配客户端** | 《王者万象棋》安卓版（`S2 • 2.0.1`） | 《王者万象棋》PC 版（WeGame / WXQ） |
+| **最新版本** | **`v3.4.1`** *（按钮与卡牌全机型免疫热更）* | **`v3.3`** *（在线数据同步 + 26 个大厅按钮）* |
+| **适配客户端** | 《王者万象棋》安卓版（`S2 • 2.1.0.1`） | 《王者万象棋》PC 版（`WeGame / WXQ • 2.1.0.1`） |
 | **系统要求** | Android 9 及以上（`arm64-v8a`，免 Root） | Windows 10 / 11（64 位） |
 | **支持语言** | 英语 (`EN`) 与 印度尼西亚语 (`ID`) | 英语 (`EN`) 与 印度尼西亚语 (`ID`) |
-| **卡牌贴图** | **1,646 张**（端侧完整 / 轻量模式） | **1,646 张**（原地 LZ4，+0 MB） |
+| **卡牌贴图** | **1,684 张**（端侧完整 / 轻量模式） | **1,684 张** + **26 个大厅按钮**（原地写入） |
 | **特色功能** | **Zenith Sense HUD v2**、一键清理存储、热更自适应 | 自动识别路径、一键还原、**USB 直连安卓补丁模式** |
 
 ---

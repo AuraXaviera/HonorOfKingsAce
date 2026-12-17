@@ -51,8 +51,8 @@ Official installers for both Android and Windows PC are available directly on **
 
 | Platform | Latest Build | Download |
 | :--- | :--- | :--- |
-| 📱 **Android (Rootless)** | **Zenith Launcher `v3.4.0`** | [Download APK on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
-| 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.2`** | [Download EXE on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android (Rootless)** | **Zenith Launcher `v3.4.1`** | [Download APK on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.3`** | [Download EXE on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
 > **Need the step-by-step setup guide?** Full installation tutorials, troubleshooting, and live patch notifications are hosted exclusively in our **[Discord Community](https://discord.com/invite/zmEwHybzv6)**.
@@ -66,7 +66,7 @@ Official installers for both Android and Windows PC are available directly on **
 </p>
 
 <p align="center">
-  <sub>Original Chinese card badges vs. Zenith localized textures across Season 1 &amp; Season 2 (1,646 cards) — artwork stays 100% lossless on both Android &amp; PC.</sub>
+  <sub>Original Chinese card badges vs. Zenith localized textures across Season 1 &amp; Season 2 (1,684 cards) — artwork stays 100% lossless on both Android &amp; PC.</sub>
 </p>
 
 ---
@@ -74,12 +74,12 @@ Official installers for both Android and Windows PC are available directly on **
 ## Key Highlights
 
 - **99.99% Full Parity (English & Indonesian)** — Complete localization of Heroes, Cards, Skills, Talents, Equipment, Artifacts, Synergies, Achievements, Titles, Events, Lineup Guides, Lobby UI, and localized lobby/room action graphics (`START GAME` / `MULAI GAME`, Ready, Confirm, etc.).
-- **1,646 Localized Season 1 & 2 Card Textures** — All faction bars & Awakened Gold cards (`The First Lands`, `Heluo`, `Riverlands`, `Three Kingdoms`, `Zhulu`, `Sunset Sea`, `Mecha`) plus `Effect`, `Talent`, `Skill`, `Gear`, `Tactician`/`Kontestan`, `Secret Tech`, `Card Pack`, `Diamond Frenzy`, `Resource`, and `Mission`.
-- **Native ARM64 On-Device Card Patcher (Android `v3.4.0`)** — Cuts Android language pack downloads by **87% down to ~39 MB**, patches 1,646 cards directly on-device in **~3.5 seconds**, stays resilient across minor hotfixes, and offers **Full (1,646 cards)** vs **Lite (645 core cards)** mode in Settings.
-- **1-Click Storage Cleaner & Auto-Prune (Android `v3.4.0`)** — Automatically removes outdated shard caches on startup and includes a safe 1-click **Deep Clean** tool in Settings without touching restore backups.
+- **1,684 Localized Season 1 & 2 Card Textures** — All faction bars & Awakened Gold cards (`The First Lands`, `Heluo`, `Riverlands`, `Three Kingdoms`, `Zhulu`, `Sunset Sea`, `Mecha`) plus `Effect`, `Talent`, `Skill`, `Gear`, `Tactician`/`Kontestan`, `Secret Tech`, `Card Pack`, `Diamond Frenzy`, `Resource`, and `Mission`.
+- **Native ARM64 On-Device Card & Lobby Button Patcher (Android `v3.4.1`)** — Patches **1,684 cards** & all **26 Season 2 lobby/room buttons** (`START GAME` / `MULAI GAME`, `START MATCH` / `MULAI MATCH`) directly on-device by `file_hash` (100% immune to device variant mismatches & hotfixes, SELinux-safe Android 14–16), with **Full** vs **Lite** card modes.
+- **1-Click Storage Cleaner & Auto-Prune (Android `v3.4.1`)** — Automatically removes outdated shard caches on startup and includes a safe 1-click **Deep Clean** tool in Settings without touching restore backups.
 - **Pro-Competitive Card Highlighting & Anti-Break Wrapping** — High-contrast semantic coloring for Keywords, Economy, Offense, and Defense stats paired with clean line wrapping that eliminates awkward mid-word splits.
 - **Zenith Sense HUD v2 (Android)** — Floating in-game tactical overlay featuring **32 Season 2 Official Lineups** (`4×7` board), interactive **Synergy Finder**, **13-Keyword & Color Legend Dictionary**, and 3-level opacity control.
-- **In-Place PC Patching (`v3.2`, +0 MB Growth)** — Patches all 1,493 Season 2 cards directly in-place on Windows PC with zero file bloat and instant EN ↔ ID switching.
+- **In-Place PC Patching (`v3.3`, +0 MB Growth)** — Patches all **1,531 Season 2 cards** + **26 Season 2 PC lobby buttons** directly in-place on Windows PC with Season 2 `TypePreLoad` word-wrap and instant EN ↔ ID switching.
 
 ---
 
@@ -100,11 +100,11 @@ Card descriptions are automatically styled with native high-contrast colors for 
 
 | Feature | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Latest Version** | **`v3.4.0`** *(~39 MB OTA language packs)* | **`v3.2`** *(Online data auto-sync)* |
-| **Target Client** | Honor of Kings Ace Android (`Season 2 • 2.0.1`) | Honor of Kings Ace PC (WeGame / WXQ) |
+| **Latest Version** | **`v3.4.1`** *(Variant-proof buttons + cards)* | **`v3.3`** *(Online data sync + S2 buttons)* |
+| **Target Client** | Honor of Kings Ace Android (`Season 2 • 2.1.0.1`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.1.0.1`) |
 | **Requirements** | Android 9+ (`arm64-v8a`, Zero-Root) | Windows 10 / 11 (64-bit) |
 | **Languages** | Global English (`EN`) & Bahasa Indonesia (`ID`) | Global English (`EN`) & Bahasa Indonesia (`ID`) |
-| **Card Textures** | **1,646 Cards** (On-Device Full / Lite mode) | **1,646 Cards** (In-Place LZ4, +0 MB) |
+| **Card Textures** | **1,684 Cards** (On-Device Full / Lite mode) | **1,684 Cards** + **26 Lobby Buttons** (In-Place) |
 | **Signature Extras** | **Zenith Sense HUD v2**, Storage Cleaner, Adaptive Hotfix | Auto Directory Detect, One-Click Restore, **Android USB Mode** |
 
 ---

@@ -51,8 +51,8 @@ Installer resmi untuk Android dan Windows PC tersedia langsung di **[GitHub Rele
 
 | Platform | Versi Terbaru | Tautan Unduhan |
 | :--- | :--- | :--- |
-| 📱 **Android (Tanpa Root)** | **Zenith Launcher `v3.4.0`** | [Unduh APK di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
-| 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.2`** | [Unduh EXE di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android (Tanpa Root)** | **Zenith Launcher `v3.4.1`** | [Unduh APK di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.3`** | [Unduh EXE di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
 > **Butuh panduan & tutorial pemasangan lengkap?** Seluruh tutorial pemasangan langkah demi langkah, solusi kendala, dan info update tersedia khusus di **[Server Discord Resmi Zenith](https://discord.com/invite/zmEwHybzv6)**.
@@ -66,7 +66,7 @@ Installer resmi untuk Android dan Windows PC tersedia langsung di **[GitHub Rele
 </p>
 
 <p align="center">
-  <sub>Label bawah kartu asli Mandarin vs. hasil lokalisasi Zenith Season 1 &amp; Season 2 (1.646 kartu) — ilustrasi hero tetap 100% utuh di Android maupun PC.</sub>
+  <sub>Label bawah kartu asli Mandarin vs. hasil lokalisasi Zenith Season 1 &amp; Season 2 (1.684 kartu) — ilustrasi hero tetap 100% utuh di Android maupun PC.</sub>
 </p>
 
 ---
@@ -74,12 +74,12 @@ Installer resmi untuk Android dan Windows PC tersedia langsung di **[GitHub Rele
 ## Fitur Unggulan
 
 - **Cakupan 99,99% Setara Penuh (ID & EN)** — Mencakup Hero, Kartu, Skill, Bakat, Equipment, Artefak, Sinergi, Pencapaian, Gelar, Event, Panduan Lineup, menu Lobi, serta grafis tombol utama (`MULAI GAME` / `START GAME`, Siap, Konfirmasi, dll.).
-- **1.646 Label Kartu Season 1 & 2 Bebas Mandarin** — Seluruh faksi (bar datar & kartu emas AWAKENED: `The First Lands`, `Heluo`, `Riverlands`, `Three Kingdoms`, `Zhulu`, `Sunset Sea`, `Mecha`) plus `Efek`, `Talent`, `Skill`, `Gear`, `Kontestan`/`Tactician`, `Secret Tech`, `Paket Kartu`, `Diamond Frenzy`, `Resource`, dan `Misi`.
-- **On-Device Card Patcher Native ARM64 (Android `v3.4.0`)** — Memangkas ukuran unduhan paket bahasa **87% menjadi hanya ~39 MB**, menambal 1.646 kartu langsung di HP dalam **~3,5 detik**, tahan update hotfix kecil, serta dilengkapi opsi **Mode Penuh (1.646 kartu)** vs **Hemat (645 kartu utama)** di tab Atur.
-- **Sapu Bersih Memori 1-Klik & Auto-Prune (Android `v3.4.0`)** — Membersihkan otomatis berkas shard usang saat aplikasi dibuka plus tombol **Sapu Bersih** aman yang tidak menyentuh backup pemulihan.
+- **1.684 Label Kartu Season 1 & 2 Bebas Mandarin** — Seluruh faksi (bar datar & kartu emas AWAKENED: `The First Lands`, `Heluo`, `Riverlands`, `Three Kingdoms`, `Zhulu`, `Sunset Sea`, `Mecha`) plus `Efek`, `Talent`, `Skill`, `Gear`, `Kontestan`/`Tactician`, `Secret Tech`, `Paket Kartu`, `Diamond Frenzy`, `Resource`, dan `Misi`.
+- **On-Device Card & Lobby Button Patcher ARM64 (Android `v3.4.1`)** — Menambal **1.684 kartu** & seluruh **26 tombol lobi/room** (`MULAI GAME` / `MULAI MATCH`) langsung di HP berdasarkan `file_hash` (100% kebal beda varian HP & hotfix, aman SELinux Android 14–16), dengan opsi **Mode Penuh** vs **Hemat**.
+- **Sapu Bersih Memori 1-Klik & Auto-Prune (Android `v3.4.1`)** — Membersihkan otomatis berkas shard usang saat aplikasi dibuka plus tombol **Sapu Bersih** aman yang tidak menyentuh backup pemulihan.
 - **Mode Kartu Pro-Competitive & Anti Kata Patah** — Pewarnaan semantik kontras tinggi untuk Keyword, stat Ekonomi, Serangan, dan Pertahanan disertai pemenggalan baris presisi agar kata tidak patah di tengah.
 - **Zenith Sense HUD v2 (Android)** — Overlay taktis melayang saat bermain berisi **32 Lineup Resmi Season 2** (`4×7` mini-board), **Cek Sinergi** interaktif, **Kamus 13 Keyword & Legenda Warna**, dan kontrol transparansi 3 tingkat.
-- **Patching In-Place PC (`v3.2`, +0 MB)** — Menambal seluruh 1.493 kartu S2 langsung *in-place* di Windows PC tanpa menambah ukuran berkas game, serta bisa bolak-balik ganti bahasa ID ↔ EN tanpa Restore.
+- **Patching In-Place PC (`v3.3`, +0 MB)** — Menambal seluruh **1.531 kartu S2** + **26 tombol lobi S2 PC** langsung *in-place* di Windows PC dengan word-wrap S2 `TypePreLoad` dan ganti bahasa ID ↔ EN instan.
 
 ---
 
@@ -100,11 +100,11 @@ Deskripsi kartu diberi sorotan warna kontras tinggi agar mudah dibaca di tengah 
 
 | Fitur | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Versi Terbaru** | **`v3.4.0`** *(Paket bahasa OTA ~39 MB)* | **`v3.2`** *(Sinkron data online otomatis)* |
-| **Target Game** | Honor of Kings Ace Android (`Season 2 • 2.0.1`) | Honor of Kings Ace PC (WeGame / WXQ) |
+| **Versi Terbaru** | **`v3.4.1`** *(Tombol & kartu kebal varian)* | **`v3.3`** *(Sinkron online + 26 tombol S2)* |
+| **Target Game** | Honor of Kings Ace Android (`Season 2 • 2.1.0.1`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.1.0.1`) |
 | **Kebutuhan** | Android 9+ (`arm64-v8a`, Tanpa Root) | Windows 10 / 11 (64-bit) |
 | **Bahasa** | Bahasa Indonesia (`ID`) & Bahasa Inggris (`EN`) | Bahasa Indonesia (`ID`) & Bahasa Inggris (`EN`) |
-| **Tekstur Kartu** | **1.646 Kartu** (On-Device Penuh / Hemat) | **1.646 Kartu** (In-Place LZ4, +0 MB) |
+| **Tekstur Kartu** | **1.684 Kartu** (On-Device Penuh / Hemat) | **1.684 Kartu** + **26 Tombol Lobi** (In-Place) |
 | **Keunggulan** | **Zenith Sense HUD v2**, Sapu Bersih Memori, Adaptif Hotfix | Deteksi Folder Otomatis, Pulihkan 1 Klik, **Mode USB Android** |
 
 ---
