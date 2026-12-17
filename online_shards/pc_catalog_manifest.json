@@ -1,41 +1,41 @@
 {
  "schema": 1,
  "kind": "zenith-pc-catalog",
- "dataSeq": 2026121601,
- "dataVersion": "2026-12-16",
- "label": "16 Des 2026 (1.493 Kartu S2 + Fix EN)",
- "minPatcher": "3.2",
+ "dataSeq": 2026121701,
+ "dataVersion": "2026-12-17",
+ "label": "17 Des 2026 (2.1.0.1)",
+ "minPatcher": "3.3",
  "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
- "publishedAt": "2026-12-16T11:33:23Z",
- "releaseTag": "pc-data-2026121601",
+ "publishedAt": "2026-12-17T05:01:01Z",
+ "releaseTag": "pc-data-2026121701",
  "files": {
   "catalog_id.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "f863f55465daabb2e19ef7c4814f0835",
-   "plainSha256": "37c513c9584c2bcd7c53399b030a562c307df15b14ff93c802980cc47e2d8df0",
-   "sha256": "8EB733DAD631F09E4B4EBF3F7E7384CB138487460F4D1AC452C8D6FD8B31CE41",
-   "sizeBytes": 6726167,
+   "keyId": "16e081598c1a7e7956b6f136e8092716",
+   "plainSha256": "8e07596113edd73f233b915c0f13fb626ebd4dd0ab64beb86b3b65bf174ced9d",
+   "sha256": "E6CDFF360D037087D3A931CE1E5AAB1DD883F13759AEFDD2569D23E1561C0240",
+   "sizeBytes": 6747730,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121601/catalog_id.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121701/catalog_id.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_id.json.gz.zbe"
    ]
   },
   "catalog_en.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "f863f55465daabb2e19ef7c4814f0835",
-   "plainSha256": "3407197a015cf767be78d76d322609e781103bb1d024898ff37585707f4d0f4a",
-   "sha256": "4BDE61DF0E5693D5082E05E51183A703C3EADBF6EB2B0581CE201AD84D115A8B",
-   "sizeBytes": 6698369,
+   "keyId": "16e081598c1a7e7956b6f136e8092716",
+   "plainSha256": "01f2a1cbb38c83264a8314b84d6ef97c3d2c804d8f138bdf3eba32cc1f98d025",
+   "sha256": "582984143A3A01AC7F47E57326E67E791DD50D4DDC7FF805A6E3BB4149DFD2ED",
+   "sizeBytes": 6715025,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121601/catalog_en.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121701/catalog_en.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_en.json.gz.zbe"
    ]
   }
  },
  "changelog": {
   "title": {
-   "id": "Data terjemahan 16 Des 2026 (1.493 Kartu S2 + Fix EN)",
-   "en": "Translation data 16 Des 2026 (1.493 Kartu S2 + Fix EN)"
+   "id": "Data terjemahan 17 Des 2026 (2.1.0.1)",
+   "en": "Translation data 17 Des 2026 (2.1.0.1)"
   },
   "notes": {
    "id": [],
