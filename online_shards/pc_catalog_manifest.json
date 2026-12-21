@@ -1,41 +1,41 @@
 {
  "schema": 1,
  "kind": "zenith-pc-catalog",
- "dataSeq": 2026121701,
- "dataVersion": "2026-12-17",
- "label": "17 Des 2026 (2.1.0.1)",
+ "dataSeq": 2026122101,
+ "dataVersion": "2026-12-21",
+ "label": "21 Des 2026 (2.1.0.2)",
  "minPatcher": "3.3",
  "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
- "publishedAt": "2026-12-17T05:01:01Z",
- "releaseTag": "pc-data-2026121701",
+ "publishedAt": "2026-12-21T15:35:44Z",
+ "releaseTag": "pc-data-2026122101",
  "files": {
   "catalog_id.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "16e081598c1a7e7956b6f136e8092716",
-   "plainSha256": "8e07596113edd73f233b915c0f13fb626ebd4dd0ab64beb86b3b65bf174ced9d",
-   "sha256": "E6CDFF360D037087D3A931CE1E5AAB1DD883F13759AEFDD2569D23E1561C0240",
-   "sizeBytes": 6747730,
+   "keyId": "dd76c5a4fdd05f4bfb0f16104e04a870",
+   "plainSha256": "12420b29de073790769c19779097b8573b41158382ef5e1038b5e5dfa1a62801",
+   "sha256": "DDA769A17A74CB7499D3907F3FF1AEC67941AD1D92CB2E9478CEA963D14FBD40",
+   "sizeBytes": 6747763,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121701/catalog_id.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026122101/catalog_id.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_id.json.gz.zbe"
    ]
   },
   "catalog_en.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "16e081598c1a7e7956b6f136e8092716",
-   "plainSha256": "01f2a1cbb38c83264a8314b84d6ef97c3d2c804d8f138bdf3eba32cc1f98d025",
-   "sha256": "582984143A3A01AC7F47E57326E67E791DD50D4DDC7FF805A6E3BB4149DFD2ED",
-   "sizeBytes": 6715025,
+   "keyId": "dd76c5a4fdd05f4bfb0f16104e04a870",
+   "plainSha256": "070e575b7162a3d636ceffc8bdbf306fc42e154212c12d66f4312752d3e1decb",
+   "sha256": "D562372BBEAACFAA8237FA5AD663AF6CA0A740692AA9FEBF1AB2D786909AECAC",
+   "sizeBytes": 6714984,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026121701/catalog_en.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026122101/catalog_en.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_en.json.gz.zbe"
    ]
   }
  },
  "changelog": {
   "title": {
-   "id": "Data terjemahan 17 Des 2026 (2.1.0.1)",
-   "en": "Translation data 17 Des 2026 (2.1.0.1)"
+   "id": "Data terjemahan 21 Des 2026 (2.1.0.2)",
+   "en": "Translation data 21 Des 2026 (2.1.0.2)"
   },
   "notes": {
    "id": [],
