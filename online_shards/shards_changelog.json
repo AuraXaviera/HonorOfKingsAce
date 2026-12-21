@@ -1,25 +1,21 @@
 {
   "schema": 1,
-  "version": "2026-12-17.1",
-  "date": "2026-12-17",
+  "version": "2026-12-21.1",
+  "date": "2026-12-21",
   "title": {
-    "id": "Update Data Game 2.1.0.1 (17 Des): Teks Baru & 1.684 Kartu S1+S2",
-    "en": "Game Data Update 2.1.0.1 (Dec 17): New Content & 1,684 S1+S2 Cards"
+    "id": "Update Data Game 2.1.0.2 (21 Des)",
+    "en": "Game Data Update 2.1.0.2 (Dec 21)"
   },
   "notes": {
     "id": [
-      "Dukungan penuh update game Honor of Kings Ace 2.1.0.1 — seluruh terjemahan diperbarui untuk versi terbaru.",
-      "Zenith Launcher v3.4.1: fix permanen tombol utama lobi & room (MULAI GAME, MULAI MATCH, dll.) agar tidak balik bahasa Mandarin di berbagai tipe HP maupun setelah hotfix, serta stabil di Android 14–16.",
-      "Terjemahan lengkap konten baru (ID & EN): event Super Weekend, River Party, Loopy Blind Box, Cat Space Station, Supreme Call Ying Lu, rework Nezha / Wang Zhaojun / Nuwa / Sakeer, Kartu Proteksi Poin, Team Carry, & panduan lineup.",
-      "Perapian teks bertumpuk pada Event 7 Hari ('Siap klaim') & menu Room ('Tidak ada teman cocok').",
-      "+38 kartu Season 2 baru ditambahkan (total 1.684 kartu S1+S2 bebas Mandarin; mendukung Mode Penuh & Hemat) disertai perbaikan pemenggalan baris teks."
+      "Dukungan penuh update game Honor of Kings Ace 2.1.0.2 — seluruh terjemahan diperbarui untuk versi data terbaru.",
+      "Terjemahan baru (ID & EN): skin kolaborasi Xiao Qiao & Zhou Yu Line Puppy serta tag gaya main & panduan Taktisi terbaru.",
+      "Seluruh 1.684 kartu Season 1 & 2 serta 26 tombol utama lobi & room tetap terpasang penuh tanpa balik Mandarin."
     ],
     "en": [
-      "Full support for Honor of Kings Ace game update 2.1.0.1 — all localizations updated for the latest version.",
-      "Zenith Launcher v3.4.1: permanent fix for lobby & room action buttons (START GAME, START MATCH, etc.) across different devices and hotfixes, with improved Android 14–16 stability.",
-      "Complete new content localization (EN & ID): Super Weekend perks, River Party, Loopy Blind Box, Cat Space Station, Ying Lu Supreme Call, Nezha / Wang Zhaojun / Nuwa / Sakeer reworks, Score Protection, Team Carry, & lineup guides.",
-      "Polished overlapping 7-Day Event ('Claimable') & Room ('No matching friends') UI labels.",
-      "+38 new Season 2 cards added (1,684 localized S1+S2 cards total; Full & Lite modes supported) along with improved text line wrapping."
+      "Full support for Honor of Kings Ace game update 2.1.0.2 — all localizations updated for the latest game data.",
+      "New localizations (EN & ID): Xiao Qiao & Zhou Yu Line Puppy collab skins plus new Tactician playstyle tags and guide tips.",
+      "All 1,684 Season 1 & 2 cards and 26 main lobby & room buttons stay fully localized without reverting to Chinese."
     ]
   }
 }
