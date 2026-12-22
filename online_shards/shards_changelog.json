@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "version": "2026-12-22.1",
+  "version": "2026-12-22.2",
   "date": "2026-12-22",
   "title": {
-    "id": "Perbaikan Bahasa (22 Des)",
-    "en": "Translation Fixes (Dec 22)"
+    "id": "Lineup & Menu Lebih Rapi (22 Des)",
+    "en": "Cleaner Lineups & Menus (Dec 22)"
   },
   "notes": {
     "id": [
-      "Nama kartu, item, skill, dan mode kini memakai nama Inggris yang sama dengan judulnya di game, juga saat disebut di tengah kalimat.",
-      "Ratusan kalimat kartu dan efek dirapikan: terjemahan kaku, istilah harfiah, dan spasi yang hilang.",
-      "Nama hero dan istilah diseragamkan, misalnya Kaizer, Cirrus, Yaria, Initiate, Basic Attack, dan True DMG.",
+      "Penjelasan lineup di halaman Lineup Resmi kini berbahasa Indonesia.",
+      "Label menu yang bertumpuk atau terpotong sudah dirapikan, misalnya di Craft, Pass, dan Season.",
+      "Beberapa istilah di Setting dan teks kartu dibuat lebih jelas.",
       "Tetap untuk data game 2.1.0.2. Cukup Suntik Data sekali lagi, tidak perlu Pulihkan dulu."
     ],
     "en": [
-      "Fixed over 100 broken or unclear card texts, plus many awkward sentences and missing spaces.",
-      "Hero, faction and keyword names are now consistent, e.g. Kaizer, Cirrus, Riverlands, Arcomia Core and Initiate.",
-      "\"Chessplayer\" EXP/HP is now \"Tactician\" EXP/HP.",
+      "Lineup descriptions on the Official Lineup page are now in English.",
+      "Overlapping or cut-off menu labels are tidied up, e.g. in Craft, Pass and Season.",
+      "Some Settings terms and card texts are clearer.",
       "Still for game data 2.1.0.2. Just inject the data again; no restore needed first."
     ]
   }
