@@ -52,7 +52,7 @@ Official installers for both Android and Windows PC are available directly on **
 | Platform | Latest Build | Download |
 | :--- | :--- | :--- |
 | 📱 **Android (Rootless)** | **Zenith Launcher `v3.5.0`** | [Download APK on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
-| 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.4`** | [Download EXE on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.4.1`** | [Download EXE on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
 > **Need the step-by-step setup guide?** Full installation tutorials, troubleshooting, and live patch notifications are hosted exclusively in our **[Discord Community](https://discord.com/invite/zmEwHybzv6)**.
@@ -100,7 +100,7 @@ Card descriptions are automatically styled with native high-contrast colors for 
 
 | Feature | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Latest Version** | **`v3.5.0`** *(Faster injection + 1-phone QR login)* | **`v3.4`** *(Safe Mode + lighter on your PC)* |
+| **Latest Version** | **`v3.5.0`** *(Faster injection + 1-phone QR login)* | **`v3.4.1`** *(Android USB mode fixed)* |
 | **Target Client** | Honor of Kings Ace Android (`Season 2 • 2.2.0.1`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.2.0.1`) |
 | **Requirements** | Android 9+ (`arm64-v8a`, Zero-Root) | Windows 10 / 11 (64-bit) |
 | **Languages** | Global English (`EN`) & Bahasa Indonesia (`ID`) | Global English (`EN`) & Bahasa Indonesia (`ID`) |
