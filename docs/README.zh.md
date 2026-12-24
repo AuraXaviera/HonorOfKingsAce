@@ -51,8 +51,8 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 
 | 平台 | 最新版本 | 下载入口 |
 | :--- | :--- | :--- |
-| 📱 **Android（免 Root）** | **Zenith Launcher `v3.4.1`** | [前往 GitHub Releases 下载 APK](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
-| 🖥️ **Windows PC（WeGame / WXQ）** | **Zenith Patcher `v3.3`** | [前往 GitHub Releases 下载 EXE](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android（免 Root）** | **Zenith Launcher `v3.5.0`** | [前往 GitHub Releases 下载 APK](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 🖥️ **Windows PC（WeGame / WXQ）** | **Zenith Patcher `v3.4`** | [前往 GitHub Releases 下载 EXE](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
 > **需要完整图文安装教程？** 详细安装步骤、常见问题排查与最新热更通知均发布在官方 **[Discord 社区](https://discord.com/invite/zmEwHybzv6)**。
@@ -100,8 +100,8 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 
 | 特性 | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **最新版本** | **`v3.4.1`** *（按钮与卡牌全机型稳定）* | **`v3.3`** *（在线数据同步 + S2 大厅按钮）* |
-| **适配客户端** | 《王者万象棋》安卓版（`S2 • 2.1.0.1`） | 《王者万象棋》PC 版（`WeGame / WXQ • 2.1.0.1`） |
+| **最新版本** | **`v3.5.0`** *（注入更快 + 单机扫码登录）* | **`v3.4`** *（安全模式 + 更低占用）* |
+| **适配客户端** | 《王者万象棋》安卓版（`S2 • 2.2.0.1`） | 《王者万象棋》PC 版（`WeGame / WXQ • 2.2.0.1`） |
 | **系统要求** | Android 9 及以上（`arm64-v8a`，免 Root） | Windows 10 / 11（64 位） |
 | **支持语言** | 英语 (`EN`) 与 印度尼西亚语 (`ID`) | 英语 (`EN`) 与 印度尼西亚语 (`ID`) |
 | **卡牌贴图** | **1,684 张**（完整 / 轻量模式） | **1,684 张** + **大厅按钮** |

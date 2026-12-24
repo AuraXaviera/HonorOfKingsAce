@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "2026-12-22.2",
-  "date": "2026-12-22",
+  "version": "2026-12-24.1",
+  "date": "2026-12-24",
   "title": {
-    "id": "Lineup & Menu Lebih Rapi (22 Des)",
-    "en": "Cleaner Lineups & Menus (Dec 22)"
+    "id": "Siap untuk Update Game v2.2.1 (24 Des)",
+    "en": "Ready for Game Update v2.2.1 (Dec 24)"
   },
   "notes": {
     "id": [
-      "Penjelasan lineup di halaman Lineup Resmi kini berbahasa Indonesia.",
-      "Label menu yang bertumpuk atau terpotong sudah dirapikan, misalnya di Craft, Pass, dan Season.",
-      "Beberapa istilah di Setting dan teks kartu dibuat lebih jelas.",
-      "Tetap untuk data game 2.1.0.2. Cukup Suntik Data sekali lagi, tidak perlu Pulihkan dulu."
+      "Untuk data game terbaru, 2.2.0.1. Update gamenya dulu sampai lobi, tutup, lalu Suntik Data.",
+      "Talent dan kartu baru sudah diterjemahkan, termasuk Tidal Duet, Sea's Gift, dan perubahan Diaochan, Sakeer, serta Angela.",
+      "Diamond Frenzy, Tantangan Faction, status teman, dan pemutar musik yang baru sudah berbahasa Indonesia.",
+      "Teks di papan rank tidak terpotong lagi (perlu Zenith Launcher 3.5.0)."
     ],
     "en": [
-      "Lineup descriptions on the Official Lineup page are now in English.",
-      "Overlapping or cut-off menu labels are tidied up, e.g. in Craft, Pass and Season.",
-      "Some Settings terms and card texts are clearer.",
-      "Still for game data 2.1.0.2. Just inject the data again; no restore needed first."
+      "For the latest game data, 2.2.0.1. Update the game to the lobby first, close it, then inject the data.",
+      "New Talents and cards are translated, including Tidal Duet, Sea's Gift, and the Diaochan, Sakeer and Angela changes.",
+      "The new Diamond Frenzy, Faction Challenge, friend status and music player texts are now in English.",
+      "Text on the rank plate is no longer cut off (needs Zenith Launcher 3.5.0)."
     ]
   }
 }

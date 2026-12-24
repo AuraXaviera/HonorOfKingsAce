@@ -1,8 +1,8 @@
 {
   "manifestVersion": "6.0",
-  "appVersion": "3.4.1",
-  "buildCode": 33,
-  "updatedAt": "2026-12-22T14:44:01Z",
+  "appVersion": "3.5.0",
+  "buildCode": 34,
+  "updatedAt": "2026-12-24T02:28:47Z",
   "gameApk": {
     "testedVersionCodes": [
       774472,
@@ -469,50 +469,50 @@
     }
   },
   "launcher": {
-    "versionCode": 33,
-    "versionName": "3.4.1",
+    "versionCode": 34,
+    "versionName": "3.5.0",
     "url": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest",
     "message": {
-      "id": "UPDATE TERSEDIA: Zenith Launcher 3.4.1 hadir di GitHub Releases! Baru: On-Device Card Patcher 1.646 Kartu S2 (unduhan turun 87% jadi ~39 MB!), pilihan Mode Penuh/Hemat, & Sapu Bersih Memori 1-Klik. Unduh di GitHub Releases / Discord Zenith, pasang menimpa versi lama.",
-      "en": "UPDATE AVAILABLE: Zenith Launcher 3.4.1 is live on GitHub Releases! New: On-Device Card Patcher for 1,646 S2 Cards (download shrunk 87% to ~39 MB!), Full/Lite Mode toggle, & 1-Click Storage Cleaner. Download from GitHub Releases / Zenith Discord and install over the old version."
+      "id": "UPDATE TERSEDIA: Zenith Launcher 3.5.0. Suntik Data jauh lebih cepat, login QR cukup dengan 1 HP, update APK game tanpa logout, dan tampilan baru yang lebih rapi. Mendukung data game 2.2.0.1. Unduh di GitHub Releases atau Discord Zenith, lalu pasang menimpa versi lama.",
+      "en": "UPDATE AVAILABLE: Zenith Launcher 3.5.0. Much faster data injection, QR login with one phone, game APK updates without logging out, and a cleaner new look. Supports game data 2.2.0.1. Download from GitHub Releases or the Zenith Discord and install over the old version."
     }
   },
   "packagesV6": {
     "id": {
       "language": "id",
       "displayName": "Bahasa Indonesia",
-      "fileName": "golden_shards_id_v3.4.1_d2.1.0.2_e945e195e18b.zbe",
+      "fileName": "golden_shards_id_v3.4.1_d2.2.0.1_245429b0740e.zbe",
       "format": "official-v2",
       "compat": {
         "1": {
-          "base": "348AE3AC024431638A6DCE08241F38FA63CDC31FA338337C9F716825BBFF1A59",
-          "installed": "8B8221E5C3861612196F8C0E06F635588672A99E6130DC3E0F598CEF89028434",
-          "packageHash": "80006641355741562",
+          "base": "C9C01F8D38BBFE5720A809A7BA3A25B9F10813464E76D35809BEBBCA95EF51D0",
+          "installed": "B3694D64AEFA9FF331E062008749F75CD7DEB5B909DF034C37C5C328511A73EF",
+          "packageHash": "15816430445528199812",
           "alsoCompatible": [
-            "1742B5BA87DF252119B99B5E34001E8986D93398C79E50070F297C85F2DC8F49"
+            "BEAB9E9CF56A136651236C5A2C35CA096CC45706936FBA2E0B87020EF4D80BD3"
           ]
         },
         "10": {
-          "base": "BC43452E6D03E1A36D99A250FFF788FCD00857D0D18F129FA38C4B3F2AE961B2",
-          "installed": "BC43452E6D03E1A36D99A250FFF788FCD00857D0D18F129FA38C4B3F2AE961B2",
-          "packageHash": "5589221409586723979",
+          "base": "53A3FB9A8150DF9A8762EB9799006E973439A6B4E75D798507048591DD38E31C",
+          "installed": "53A3FB9A8150DF9A8762EB9799006E973439A6B4E75D798507048591DD38E31C",
+          "packageHash": "18054207101153509673",
           "alsoCompatible": [
-            "BC43452E6D03E1A36D99A250FFF788FCD00857D0D18F129FA38C4B3F2AE961B2"
+            "53A3FB9A8150DF9A8762EB9799006E973439A6B4E75D798507048591DD38E31C"
           ]
         }
       },
       "dataBaseline": {
-        "build": "20261219080957",
-        "version": "2.1.0.2",
+        "build": "20261223115824",
+        "version": "2.2.0.1",
         "sizes": {
-          "1": 63235
+          "1": 63292
         }
       },
-      "dataVersion": "2.1.0.2",
-      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_id_v3.4.1_d2.1.0.2_e945e195e18b.zbe",
-      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_id_v3.4.1_d2.1.0.2_e945e195e18b.zbe",
-      "sha256": "E945E195E18B587BA980385392D71A281611D50389FF57AC0F388F8032FE0EC3",
-      "sizeBytes": 60278817,
+      "dataVersion": "2.2.0.1",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_id_v3.4.1_d2.2.0.1_245429b0740e.zbe",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_id_v3.4.1_d2.2.0.1_245429b0740e.zbe",
+      "sha256": "245429B0740EC96111702A7384B1405FFC2B3F6381F8560C1D17EC93734FD802",
+      "sizeBytes": 61970576,
       "shardsIncluded": [
         "1",
         "10"
@@ -524,45 +524,45 @@
       "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
       "bitExactVerified": false,
       "encryption": "zbe-v2",
-      "keyId": "ff4e6b36e3ede1cdb818226f4f7427d4",
+      "keyId": "3db79f582d4588f9036994411c0a43f4",
       "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
-      "plainSha256": "5ADE4727C88D789F1699E884073723D5B3010895DB21A0B20BA4BAA58BCAE9B5"
+      "plainSha256": "E60364C4484ED52D61B9017E858C13F3674363199D7ECD7115E03B35DCB12FCF"
     },
     "en": {
       "language": "en",
       "displayName": "Global English",
-      "fileName": "golden_shards_en_v3.4.1_d2.1.0.2_a84715b85a90.zbe",
+      "fileName": "golden_shards_en_v3.4.1_d2.2.0.1_8473414bf97e.zbe",
       "format": "official-v2",
       "compat": {
         "1": {
-          "base": "348AE3AC024431638A6DCE08241F38FA63CDC31FA338337C9F716825BBFF1A59",
-          "installed": "1742B5BA87DF252119B99B5E34001E8986D93398C79E50070F297C85F2DC8F49",
-          "packageHash": "80006641355741562",
+          "base": "C9C01F8D38BBFE5720A809A7BA3A25B9F10813464E76D35809BEBBCA95EF51D0",
+          "installed": "BEAB9E9CF56A136651236C5A2C35CA096CC45706936FBA2E0B87020EF4D80BD3",
+          "packageHash": "15816430445528199812",
           "alsoCompatible": [
-            "8B8221E5C3861612196F8C0E06F635588672A99E6130DC3E0F598CEF89028434"
+            "B3694D64AEFA9FF331E062008749F75CD7DEB5B909DF034C37C5C328511A73EF"
           ]
         },
         "10": {
-          "base": "BC43452E6D03E1A36D99A250FFF788FCD00857D0D18F129FA38C4B3F2AE961B2",
-          "installed": "BC43452E6D03E1A36D99A250FFF788FCD00857D0D18F129FA38C4B3F2AE961B2",
-          "packageHash": "5589221409586723979",
+          "base": "53A3FB9A8150DF9A8762EB9799006E973439A6B4E75D798507048591DD38E31C",
+          "installed": "53A3FB9A8150DF9A8762EB9799006E973439A6B4E75D798507048591DD38E31C",
+          "packageHash": "18054207101153509673",
           "alsoCompatible": [
-            "BC43452E6D03E1A36D99A250FFF788FCD00857D0D18F129FA38C4B3F2AE961B2"
+            "53A3FB9A8150DF9A8762EB9799006E973439A6B4E75D798507048591DD38E31C"
           ]
         }
       },
       "dataBaseline": {
-        "build": "20261219080957",
-        "version": "2.1.0.2",
+        "build": "20261223115824",
+        "version": "2.2.0.1",
         "sizes": {
-          "1": 63235
+          "1": 63292
         }
       },
-      "dataVersion": "2.1.0.2",
-      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_en_v3.4.1_d2.1.0.2_a84715b85a90.zbe",
-      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_en_v3.4.1_d2.1.0.2_a84715b85a90.zbe",
-      "sha256": "A84715B85A9069EE7A388D4D6D479C3874DAB1686DFCE78A2FA041745E6D725E",
-      "sizeBytes": 60667985,
+      "dataVersion": "2.2.0.1",
+      "primaryUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_en_v3.4.1_d2.2.0.1_8473414bf97e.zbe",
+      "mirrorUrl": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/v3.4.1/golden_shards_en_v3.4.1_d2.2.0.1_8473414bf97e.zbe",
+      "sha256": "8473414BF97ECBA956AFA22CD5E86EE7F469C853C254E2118E030B2EE567127B",
+      "sizeBytes": 62360997,
       "shardsIncluded": [
         "1",
         "10"
@@ -574,9 +574,9 @@
       "engine": "build_device_patch (mesin resmi PC patcher); tabel ber-checksum tidak ditulis ulang",
       "bitExactVerified": false,
       "encryption": "zbe-v2",
-      "keyId": "315ade6a61c24c9959ed90afb58025f6",
+      "keyId": "68364473c5724e5bb16e08fc6f7cf085",
       "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
-      "plainSha256": "AA27506B25B9975B1FFC3C9ABB9978460174329A76923960093301FD45C091A9"
+      "plainSha256": "509F18280E9A6EC21F89193D3BD0DD2DD004E04B811AC0719F602ACB79DAFBC3"
     }
   }
 }
