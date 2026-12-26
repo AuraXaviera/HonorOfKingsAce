@@ -1,53 +1,45 @@
 {
  "schema": 1,
  "kind": "zenith-pc-catalog",
- "dataSeq": 2026122401,
- "dataVersion": "2026-12-24",
- "label": "24 Des 2026 (2.2.0.1)",
+ "dataSeq": 2026122601,
+ "dataVersion": "2026-12-26",
+ "label": "26 Des 2026 (2.2.1.2)",
  "minPatcher": "3.3",
  "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
- "publishedAt": "2026-12-24T01:50:46Z",
- "releaseTag": "pc-data-2026122401",
+ "publishedAt": "2026-12-26T06:28:41Z",
+ "releaseTag": "pc-data-2026122601",
  "files": {
   "catalog_id.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "302c8e13c988c334093511789ac771ed",
-   "plainSha256": "e34b1264f2fbb76e03a9e14c34f4decc4aa42e776586978b9f62d3823cd0fb71",
-   "sha256": "AC4B8C1A2DE92BA153F1980132BA46E6E2A60DE321FE8A834607ECF405C2E168",
-   "sizeBytes": 6767615,
+   "keyId": "057bb06433544f1173df05945679015c",
+   "plainSha256": "b4d578d57b347cee25416b16d85e6855b964f8533c7fdf45281a6c86bd7b1589",
+   "sha256": "7DDEE4A67EA5B1E836107520C3954FBF0715A4744AE0AF5A0558A28F00F80D78",
+   "sizeBytes": 7143676,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026122401/catalog_id.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026122601/catalog_id.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_id.json.gz.zbe"
    ]
   },
   "catalog_en.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "302c8e13c988c334093511789ac771ed",
-   "plainSha256": "dc33acca7c1dc65b755e910c004c0ebfe589aba9a951f8c79466816abcc0dfe5",
-   "sha256": "C24E886BE086D73EBE27419147F7297EA569C5E0A0CCA2F94F196F9DACD92324",
-   "sizeBytes": 6745365,
+   "keyId": "057bb06433544f1173df05945679015c",
+   "plainSha256": "a13d2a10c024637a8cffb3d1ee0ac3b236415eb304169a9e34f320ed1a2f90c8",
+   "sha256": "6D891B319B8411E0EE31261D9AD0E6629D2E139E8F723B7CD8C1E220AB7A1BCA",
+   "sizeBytes": 7117523,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026122401/catalog_en.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026122601/catalog_en.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_en.json.gz.zbe"
    ]
   }
  },
  "changelog": {
   "title": {
-   "id": "Data terjemahan 24 Des 2026 (untuk game v2.2.1)",
-   "en": "Translation data 24 Dec 2026 (for game v2.2.1)"
+   "id": "Data terjemahan 26 Des 2026 (2.2.1.2)",
+   "en": "Translation data 26 Des 2026 (2.2.1.2)"
   },
   "notes": {
-   "id": [
-    "Talent dan kartu baru sudah diterjemahkan, termasuk Tidal Duet, Sea's Gift, dan perubahan Diaochan, Sakeer, serta Angela.",
-    "Panduan Diamond Frenzy ditulis ulang supaya lebih mudah dipahami. Istilahnya kini seragam: Comeback, Tingkat Arena.",
-    "Tantangan Faction, status teman, dan pemutar musik yang baru sudah berbahasa Indonesia."
-   ],
-   "en": [
-    "New Talents and cards are translated, including Tidal Duet, Sea's Gift, and the Diaochan, Sakeer and Angela changes.",
-    "The Diamond Frenzy guide was rewritten to be easier to follow, with consistent terms: Comeback, Arena Tiers.",
-    "The new Faction Challenge, friend status and music player are translated."
-   ]
+   "id": [],
+   "en": []
   }
  }
 }
