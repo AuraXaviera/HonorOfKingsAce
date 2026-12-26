@@ -1,23 +1,25 @@
 {
   "schema": 1,
-  "version": "2026-12-24.1",
-  "date": "2026-12-24",
+  "version": "2026-12-26.1",
+  "date": "2026-12-26",
   "title": {
-    "id": "Siap untuk Update Game v2.2.1 (24 Des)",
-    "en": "Ready for Game Update v2.2.1 (Dec 24)"
+    "id": "Siap untuk Update Game v2.2.2 (26 Des)",
+    "en": "Ready for Game Update v2.2.2 (Dec 26)"
   },
   "notes": {
     "id": [
-      "Untuk data game terbaru, 2.2.0.1. Update gamenya dulu sampai lobi, tutup, lalu Suntik Data.",
-      "Talent dan kartu baru sudah diterjemahkan, termasuk Tidal Duet, Sea's Gift, dan perubahan Diaochan, Sakeer, serta Angela.",
-      "Diamond Frenzy, Tantangan Faction, status teman, dan pemutar musik yang baru sudah berbahasa Indonesia.",
-      "Teks di papan rank tidak terpotong lagi (perlu Zenith Launcher 3.5.0)."
+      "Untuk data game terbaru, 2.2.1.2. Buka game sampai lobi dulu (kalau muncul pesan galat, tekan OK dan tunggu), tutup gamenya, lalu Suntik Data.",
+      "Angka kartu yang baru diubah di game sudah ikut, termasuk Maple Leaf Dance.",
+      "Sekitar 1.000 teks menu tambahan sekarang berbahasa Indonesia.",
+      "Nama kartu, Gear, dan Talent kini sama di semua halaman, dan catatan Lineup Season 2 sudah diterjemahkan.",
+      "Teks yang terpotong atau bertumpuk di Event, Pass, Lineup, Season, dan Custom sudah dirapikan."
     ],
     "en": [
-      "For the latest game data, 2.2.0.1. Update the game to the lobby first, close it, then inject the data.",
-      "New Talents and cards are translated, including Tidal Duet, Sea's Gift, and the Diaochan, Sakeer and Angela changes.",
-      "The new Diamond Frenzy, Faction Challenge, friend status and music player texts are now in English.",
-      "Text on the rank plate is no longer cut off (needs Zenith Launcher 3.5.0)."
+      "For the latest game data, 2.2.1.2. Open the game to the lobby first (if an error message appears, press OK and wait), close it, then inject the data.",
+      "The card numbers just changed in the game are included, such as Maple Leaf Dance.",
+      "About 700 more menu texts are now in English.",
+      "Card, Gear and Talent names now match on every page, and the Season 2 Lineup notes are translated.",
+      "Cut-off or overlapping texts on Event, Pass, Lineup, Season and Custom are fixed."
     ]
   }
 }
