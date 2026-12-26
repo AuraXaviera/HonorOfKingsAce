@@ -51,7 +51,7 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 
 | 平台 | 最新版本 | 下载入口 |
 | :--- | :--- | :--- |
-| 📱 **Android（免 Root）** | **Zenith Launcher `v3.5.0`** | [前往 GitHub Releases 下载 APK](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android（免 Root）** | **Zenith Launcher `v3.6.0`** | [前往 GitHub Releases 下载 APK](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 | 🖥️ **Windows PC（WeGame / WXQ）** | **Zenith Patcher `v3.5`** | [前往 GitHub Releases 下载 EXE](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
@@ -100,7 +100,7 @@ Android 与 Windows PC 官方安装包均已在 **[GitHub Releases](https://gith
 
 | 特性 | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **最新版本** | **`v3.5.0`** *（注入更快 + 单机扫码登录）* | **`v3.5`** *（本赛季阵容 + 更多菜单翻译）* |
+| **最新版本** | **`v3.6.0`** *（更小的悬浮面板 + 34 套 S2 阵容）* | **`v3.5`** *（本赛季阵容 + 更多菜单翻译）* |
 | **适配客户端** | 《王者万象棋》安卓版（`S2 • 2.2.1.2`） | 《王者万象棋》PC 版（`WeGame / WXQ • 2.2.1.2`） |
 | **系统要求** | Android 9 及以上（`arm64-v8a`，免 Root） | Windows 10 / 11（64 位） |
 | **支持语言** | 英语 (`EN`) 与 印度尼西亚语 (`ID`) | 英语 (`EN`) 与 印度尼西亚语 (`ID`) |

@@ -51,7 +51,7 @@ Installer resmi untuk Android dan Windows PC tersedia langsung di **[GitHub Rele
 
 | Platform | Versi Terbaru | Tautan Unduhan |
 | :--- | :--- | :--- |
-| 📱 **Android (Tanpa Root)** | **Zenith Launcher `v3.5.0`** | [Unduh APK di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android (Tanpa Root)** | **Zenith Launcher `v3.6.0`** | [Unduh APK di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 | 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.5`** | [Unduh EXE di GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
@@ -100,7 +100,7 @@ Deskripsi kartu diberi sorotan warna kontras tinggi agar mudah dibaca di tengah 
 
 | Fitur | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Versi Terbaru** | **`v3.5.0`** *(Suntik lebih cepat + login QR 1 HP)* | **`v3.5`** *(Lineup musim ini + lebih banyak menu)* |
+| **Versi Terbaru** | **`v3.6.0`** *(Panel lebih kecil + 34 Lineup Season 2)* | **`v3.5`** *(Lineup musim ini + lebih banyak menu)* |
 | **Target Game** | Honor of Kings Ace Android (`Season 2 • 2.2.1.2`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.2.1.2`) |
 | **Kebutuhan** | Android 9+ (`arm64-v8a`, Tanpa Root) | Windows 10 / 11 (64-bit) |
 | **Bahasa** | Bahasa Indonesia (`ID`) & Bahasa Inggris (`EN`) | Bahasa Indonesia (`ID`) & Bahasa Inggris (`EN`) |

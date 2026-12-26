@@ -51,7 +51,7 @@ Official installers for both Android and Windows PC are available directly on **
 
 | Platform | Latest Build | Download |
 | :--- | :--- | :--- |
-| 📱 **Android (Rootless)** | **Zenith Launcher `v3.5.0`** | [Download APK on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
+| 📱 **Android (Rootless)** | **Zenith Launcher `v3.6.0`** | [Download APK on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 | 🖥️ **Windows PC (WeGame / WXQ)** | **Zenith Patcher `v3.5`** | [Download EXE on GitHub Releases](https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest) |
 
 > [!NOTE]
@@ -100,7 +100,7 @@ Card descriptions are automatically styled with native high-contrast colors for 
 
 | Feature | 📱 Zenith Launcher (Android) | 🖥️ Zenith Patcher (Windows PC) |
 | :--- | :--- | :--- |
-| **Latest Version** | **`v3.5.0`** *(Faster injection + 1-phone QR login)* | **`v3.5`** *(This season's Lineups + more menus)* |
+| **Latest Version** | **`v3.6.0`** *(Smaller panel + 34 Season 2 Lineups)* | **`v3.5`** *(This season's Lineups + more menus)* |
 | **Target Client** | Honor of Kings Ace Android (`Season 2 • 2.2.1.2`) | Honor of Kings Ace PC (`WeGame / WXQ • 2.2.1.2`) |
 | **Requirements** | Android 9+ (`arm64-v8a`, Zero-Root) | Windows 10 / 11 (64-bit) |
 | **Languages** | Global English (`EN`) & Bahasa Indonesia (`ID`) | Global English (`EN`) & Bahasa Indonesia (`ID`) |

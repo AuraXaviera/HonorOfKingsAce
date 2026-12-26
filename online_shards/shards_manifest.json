@@ -1,8 +1,8 @@
 {
   "manifestVersion": "6.0",
-  "appVersion": "3.5.0",
-  "buildCode": 34,
-  "updatedAt": "2026-12-26T00:51:19Z",
+  "appVersion": "3.6.0",
+  "buildCode": 35,
+  "updatedAt": "2026-12-26T11:19:40Z",
   "gameApk": {
     "testedVersionCodes": [
       774472,
@@ -469,12 +469,12 @@
     }
   },
   "launcher": {
-    "versionCode": 34,
-    "versionName": "3.5.0",
+    "versionCode": 35,
+    "versionName": "3.6.0",
     "url": "https://github.com/AuraXaviera/HonorOfKingsAce/releases/latest",
     "message": {
-      "id": "UPDATE TERSEDIA: Zenith Launcher 3.5.0. Suntik Data jauh lebih cepat, login QR cukup dengan 1 HP, update APK game tanpa logout, dan tampilan baru yang lebih rapi. Mendukung data game 2.2.0.1. Unduh di GitHub Releases atau Discord Zenith, lalu pasang menimpa versi lama.",
-      "en": "UPDATE AVAILABLE: Zenith Launcher 3.5.0. Much faster data injection, QR login with one phone, game APK updates without logging out, and a cleaner new look. Supports game data 2.2.0.1. Download from GitHub Releases or the Zenith Discord and install over the old version."
+      "id": "UPDATE TERSEDIA: Zenith Launcher 3.6.0. Panel Zenith Sense lebih kecil dan 34 Lineup Season 2 langsung dari game. Terjemahan di 3.5.0 tetap jalan, jadi update ini boleh kapan saja. Unduh di GitHub Releases atau Discord Zenith, lalu pasang menimpa versi lama.",
+      "en": "UPDATE AVAILABLE: Zenith Launcher 3.6.0. A smaller Zenith Sense panel and 34 Season 2 Lineups straight from the game. Translations on 3.5.0 keep working, so update whenever you like. Download from GitHub Releases or the Zenith Discord and install over the old version."
     }
   },
   "packagesV6": {
