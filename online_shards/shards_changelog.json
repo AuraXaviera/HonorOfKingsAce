@@ -1,25 +1,23 @@
 {
   "schema": 1,
-  "version": "2026-12-26.1",
-  "date": "2026-12-26",
+  "version": "2026-12-31.1",
+  "date": "2026-12-31",
   "title": {
-    "id": "Siap untuk Update Game v2.2.2 (26 Des)",
-    "en": "Ready for Game Update v2.2.2 (Dec 26)"
+    "id": "Siap untuk Update Game v2.3.1 (31 Des)",
+    "en": "Ready for Game Update v2.3.1 (Dec 31)"
   },
   "notes": {
     "id": [
-      "Untuk data game terbaru, 2.2.1.2. Buka game sampai lobi dulu (kalau muncul pesan galat, tekan OK dan tunggu), tutup gamenya, lalu Suntik Data.",
-      "Angka kartu yang baru diubah di game sudah ikut, termasuk Maple Leaf Dance.",
-      "Sekitar 1.000 teks menu tambahan sekarang berbahasa Indonesia.",
-      "Nama kartu, Gear, dan Talent kini sama di semua halaman, dan catatan Lineup Season 2 sudah diterjemahkan.",
-      "Teks yang terpotong atau bertumpuk di Event, Pass, Lineup, Season, dan Custom sudah dirapikan."
+      "Untuk data game terbaru, 2.3.0.1. Buka game sampai lobi dulu (kalau muncul pesan galat, tekan OK dan tunggu), tutup gamenya, lalu Suntik Data.",
+      "Terjemahan event baru sudah lengkap, termasuk kolaborasi Zanmang Loopy, Mystery Box Sunset Sea, Growth Fund, dan Ban Kontestan.",
+      "Deskripsi kartu, Talent, dan penyesuaian skill baru (Nezha, Wukong, Hou Yi, Riverlands, Jianmu, dll.) sudah diperbarui.",
+      "Teks menu bawaan ikut diperbarui mengikuti halaman-halaman baru di patch ini."
     ],
     "en": [
-      "For the latest game data, 2.2.1.2. Open the game to the lobby first (if an error message appears, press OK and wait), close it, then inject the data.",
-      "The card numbers just changed in the game are included, such as Maple Leaf Dance.",
-      "About 700 more menu texts are now in English.",
-      "Card, Gear and Talent names now match on every page, and the Season 2 Lineup notes are translated.",
-      "Cut-off or overlapping texts on Event, Pass, Lineup, Season and Custom are fixed."
+      "For the latest game data, 2.3.0.1. Open the game to the lobby first (if an error message appears, press OK and wait), close it, then inject the data.",
+      "New event translations are in, including the Zanmang Loopy collab, Sunset Sea Mystery Box, Growth Fund, and Tactician Ban.",
+      "Updated card, Talent, and skill descriptions (Nezha, Wukong, Hou Yi, Riverlands, Jianmu, and more).",
+      "Built-in menu texts have been refreshed to match the new pages in this patch."
     ]
   }
 }
