@@ -1,33 +1,33 @@
 {
  "schema": 1,
  "kind": "zenith-pc-catalog",
- "dataSeq": 2026123101,
+ "dataSeq": 2026123102,
  "dataVersion": "2026-12-31",
  "label": "31 Des 2026 (2.3.0.1)",
  "minPatcher": "3.3",
  "worker": "https://zenith-key.yoga-johanputra99.workers.dev",
- "publishedAt": "2026-12-31T04:54:58Z",
- "releaseTag": "pc-data-2026123101",
+ "publishedAt": "2026-12-31T05:17:14Z",
+ "releaseTag": "pc-data-2026123102",
  "files": {
   "catalog_id.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "78793781f479278ee6ddb3194d1eb3b8",
-   "plainSha256": "7d8f0797050f5a92d5d1b9a2b3871e81baded84ff774bbe7c1d0a4f45f1efbfb",
-   "sha256": "7369974EFCC105E405E0AA99911AC29E4DF4E878DDDF49E0B62DD3CC5ADB92FD",
-   "sizeBytes": 7189077,
+   "keyId": "3c34f37ef76ef47569222405ecbe0c66",
+   "plainSha256": "3628aaa474a6a6e6d9392adf4c2dc0e2a4e303ff7a85d7cfd7288f1aeaf441ca",
+   "sha256": "07425242440F025283CA09526BF2434EE9C869AD53DA68FEE592F6CD1BB5B09E",
+   "sizeBytes": 7189878,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026123101/catalog_id.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026123102/catalog_id.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_id.json.gz.zbe"
    ]
   },
   "catalog_en.json.gz": {
    "encryption": "zbe-v2",
-   "keyId": "78793781f479278ee6ddb3194d1eb3b8",
-   "plainSha256": "3c665a00f87e90d5774f4b16563773b81ac818e3e114dfe1d97f324116e23b30",
-   "sha256": "4F70D3D20937AC9BD16EEBE65D43936EEE67B86B343CF305A1F265083CF336B2",
-   "sizeBytes": 7144699,
+   "keyId": "3c34f37ef76ef47569222405ecbe0c66",
+   "plainSha256": "cb4728c61f3aeabea367829d677b0f3f6ff539962df69a446b056c853f8a50b3",
+   "sha256": "AA6B6755D60B37A3C6E1151AE083DEE71909EE6567E79DFC4625AE16B0491C16",
+   "sizeBytes": 7145372,
    "urls": [
-    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026123101/catalog_en.json.gz.zbe",
+    "https://github.com/AuraXaviera/HonorOfKingsAce/releases/download/pc-data-2026123102/catalog_en.json.gz.zbe",
     "https://raw.githubusercontent.com/AuraXaviera/HonorOfKingsAce/main/pc_catalog/catalog_en.json.gz.zbe"
    ]
   }
